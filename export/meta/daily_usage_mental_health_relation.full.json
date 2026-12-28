@@ -1,0 +1,21 @@
+{
+  "chart": "daily_usage_mental_health_relation",
+  "condition": "full",
+  "n_total": 4500,
+  "columns": [
+    "Mental_Health_Index",
+    "Daily_Usage_Hours",
+    "Age"
+  ],
+  "title": "Daily Usage and Mental Health Index",
+  "subtitle": [
+    "Observational association; not evidence of causality.",
+    "n = 4,500. LOESS trend line for all records."
+  ],
+  "n_valid": 4500,
+  "pairwise_pearson": -0.8499077942620483,
+  "shared_parameters": [
+    "brush"
+  ],
+  "panel_group": "Age"
+}

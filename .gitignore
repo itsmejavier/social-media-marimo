@@ -1,0 +1,23 @@
+# Ignore everything
+*
+
+# Whitelist
+!.gitignore
+!requirements.txt
+!CSV/
+!CSV/**
+!JSON/
+!JSON/**
+!PY/
+!PY/**
+!export/
+!export/**
+
+# Ignore specific folders (harus di bawah whitelist)
+export/data/
+**/__pycache__/
+PY/__marimo__/
+
+# Project documentation
+*.md
+!README.md

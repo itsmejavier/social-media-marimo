@@ -1,0 +1,56 @@
+{
+  "chart": "weekend_hist",
+  "condition": "tiktok_age_18_20",
+  "n_total": 687,
+  "n_valid": 687,
+  "bin_spec": {
+    "width_hours": 0.5
+  },
+  "bins": [
+    {
+      "bin_start": 0.0,
+      "bin_end": 0.5,
+      "count": 13
+    },
+    {
+      "bin_start": 0.5,
+      "bin_end": 1.0,
+      "count": 65
+    },
+    {
+      "bin_start": 1.0,
+      "bin_end": 1.5,
+      "count": 146
+    },
+    {
+      "bin_start": 1.5,
+      "bin_end": 2.0,
+      "count": 179
+    },
+    {
+      "bin_start": 2.0,
+      "bin_end": 2.5,
+      "count": 166
+    },
+    {
+      "bin_start": 2.5,
+      "bin_end": 3.0,
+      "count": 81
+    },
+    {
+      "bin_start": 3.0,
+      "bin_end": 3.5,
+      "count": 32
+    },
+    {
+      "bin_start": 3.5,
+      "bin_end": 4.0,
+      "count": 4
+    },
+    {
+      "bin_start": 4.0,
+      "bin_end": 4.5,
+      "count": 1
+    }
+  ]
+}

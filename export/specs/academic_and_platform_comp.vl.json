@@ -1,0 +1,128 @@
+{
+  "config": {
+    "view": {
+      "continuousWidth": 300,
+      "continuousHeight": 300
+    },
+    "axis": {
+      "gridOpacity": 0.25
+    },
+    "background": "transparent"
+  },
+  "data": {
+    "name": "chart_rows"
+  },
+  "mark": {
+    "type": "bar"
+  },
+  "encoding": {
+    "color": {
+      "field": "Academic_Level",
+      "scale": {
+        "scheme": "reds"
+      },
+      "sort": [
+        "High School",
+        "Undergraduate",
+        "Postgraduate"
+      ],
+      "title": "Academic Level",
+      "type": "nominal"
+    },
+    "fillOpacity": {
+      "condition": {
+        "test": "datum.Cell_Count < 30",
+        "value": 0.45
+      },
+      "value": 1
+    },
+    "opacity": {
+      "condition": {
+        "param": "param_4d389d9b38fba3f0",
+        "value": 1
+      },
+      "value": 0.25
+    },
+    "tooltip": [
+      {
+        "field": "Primary_Platform",
+        "title": "Primary Platform",
+        "type": "nominal"
+      },
+      {
+        "field": "Academic_Level",
+        "title": "Academic Level",
+        "type": "nominal"
+      },
+      {
+        "field": "Cell_Count",
+        "format": ",d",
+        "title": "Cell Count",
+        "type": "quantitative"
+      },
+      {
+        "field": "Small_Flag",
+        "title": "Small-n Status",
+        "type": "nominal"
+      }
+    ],
+    "x": {
+      "field": "Primary_Platform",
+      "sort": {
+        "field": "Cell_Count",
+        "op": "sum",
+        "order": "descending"
+      },
+      "title": "Primary Platform",
+      "type": "nominal"
+    },
+    "xOffset": {
+      "field": "Academic_Level",
+      "sort": [
+        "High School",
+        "Undergraduate",
+        "Postgraduate"
+      ],
+      "type": "nominal"
+    },
+    "y": {
+      "field": "Cell_Count",
+      "title": "Number of Records",
+      "type": "quantitative"
+    }
+  },
+  "height": 250,
+  "padding": 8,
+  "params": [
+    {
+      "name": "param_4d389d9b38fba3f0",
+      "select": {
+        "type": "point",
+        "fields": [
+          "Academic_Level"
+        ]
+      },
+      "bind": "legend"
+    }
+  ],
+  "transform": [
+    {
+      "aggregate": [
+        {
+          "op": "count",
+          "as": "Cell_Count"
+        }
+      ],
+      "groupby": [
+        "Primary_Platform",
+        "Academic_Level"
+      ]
+    },
+    {
+      "calculate": "datum.Cell_Count < 30 ? 'SMALL n (<30)' : ''",
+      "as": "Small_Flag"
+    }
+  ],
+  "width": 800,
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json"
+}

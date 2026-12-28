@@ -1,0 +1,35 @@
+{
+  "component": "kpi",
+  "condition": "full",
+  "values": {
+    "records": 4500,
+    "total_records": 4500,
+    "daily_usage": {
+      "mean": 5.295933333333332,
+      "n_valid": 4500,
+      "n_total": 4500,
+      "n_missing": 0,
+      "median": 4.7
+    },
+    "stress": {
+      "mean": 13.512123933542883,
+      "n_valid": 4454,
+      "n_total": 4500,
+      "n_missing": 46
+    },
+    "gpa": {
+      "mean": 3.4292819932049854,
+      "n_valid": 4415,
+      "n_total": 4500,
+      "n_missing": 85
+    },
+    "impact_counts": {
+      "Beneficial": 3681,
+      "Neutral": 654,
+      "Negative": 165
+    },
+    "beneficial_pct": 81.8,
+    "neutral_pct": 14.533333333333333,
+    "negative_pct": 3.6666666666666665
+  }
+}

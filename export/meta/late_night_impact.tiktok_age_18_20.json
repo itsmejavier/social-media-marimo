@@ -1,0 +1,18 @@
+{
+  "chart": "late_night_impact",
+  "condition": "tiktok_age_18_20",
+  "n_total": 687,
+  "columns": [
+    "Late_Night_Usage",
+    "Overall_Impact"
+  ],
+  "title": "Overall Impact Compared by Late-Night Usage",
+  "subtitle": [
+    "Compared by late-night usage; observational data, not causal evidence.",
+    "n = 687"
+  ],
+  "valid_n": {
+    "Late Night Usage": 687,
+    "Overall Impact": 687
+  }
+}

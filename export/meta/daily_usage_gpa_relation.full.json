@@ -1,0 +1,22 @@
+{
+  "chart": "daily_usage_gpa_relation",
+  "condition": "full",
+  "n_total": 4500,
+  "columns": [
+    "Academic_Performance_GPA",
+    "Daily_Usage_Hours",
+    "Age",
+    "Primary_Platform"
+  ],
+  "title": "Daily Usage and Academic Performance",
+  "subtitle": [
+    "Observational association; not evidence of causality.",
+    "n = 4,415 of 4,500 (records without GPA excluded). LOESS trend line."
+  ],
+  "n_valid": 4415,
+  "pairwise_pearson": -0.7100570097787985,
+  "shared_parameters": [
+    "brush"
+  ],
+  "panel_group": "Primary_Platform"
+}

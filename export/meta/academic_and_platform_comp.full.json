@@ -1,0 +1,16 @@
+{
+  "chart": "academic_and_platform_comp",
+  "condition": "full",
+  "n_total": 4500,
+  "columns": [
+    "Primary_Platform",
+    "Academic_Level"
+  ],
+  "title": "Academic Level by Primary Platform",
+  "subtitle": [
+    "n = 4,500",
+    "Cells with n < 30 are marked SMALL n (<30)."
+  ],
+  "n_valid": 4500,
+  "small_n_threshold": 30
+}

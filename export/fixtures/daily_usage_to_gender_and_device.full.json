@@ -1,0 +1,117 @@
+{
+  "chart": "daily_usage_to_gender_and_device",
+  "condition": "full",
+  "n_total": 4500,
+  "summary_rows": [
+    {
+      "Gender": "Female",
+      "Device_Type": "Smartphone",
+      "Mean_Daily_Usage_Hours": 5.310366826156299,
+      "CI_Lower": 5.195256001369714,
+      "CI_Upper": 5.425477650942884,
+      "Group_N": 1881,
+      "Small_Flag": ""
+    },
+    {
+      "Gender": "Female",
+      "Device_Type": "Tablet",
+      "Mean_Daily_Usage_Hours": 5.515151515151516,
+      "CI_Lower": 4.8707623289481035,
+      "CI_Upper": 6.159540701354928,
+      "Group_N": 66,
+      "Small_Flag": ""
+    },
+    {
+      "Gender": "Female",
+      "Device_Type": "Laptop/PC",
+      "Mean_Daily_Usage_Hours": 5.372822299651568,
+      "CI_Lower": 5.07014683007837,
+      "CI_Upper": 5.675497769224766,
+      "Group_N": 287,
+      "Small_Flag": ""
+    },
+    {
+      "Gender": "Male",
+      "Device_Type": "Smartphone",
+      "Mean_Daily_Usage_Hours": 5.30572429906542,
+      "CI_Lower": 5.179841739159612,
+      "CI_Upper": 5.431606858971228,
+      "Group_N": 1712,
+      "Small_Flag": ""
+    },
+    {
+      "Gender": "Male",
+      "Device_Type": "Tablet",
+      "Mean_Daily_Usage_Hours": 4.867796610169491,
+      "CI_Lower": 4.305753688228053,
+      "CI_Upper": 5.429839532110929,
+      "Group_N": 59,
+      "Small_Flag": ""
+    },
+    {
+      "Gender": "Male",
+      "Device_Type": "Laptop/PC",
+      "Mean_Daily_Usage_Hours": 5.033214285714285,
+      "CI_Lower": 4.7280005701795185,
+      "CI_Upper": 5.338428001249052,
+      "Group_N": 280,
+      "Small_Flag": ""
+    },
+    {
+      "Gender": "Non-Binary",
+      "Device_Type": "Smartphone",
+      "Mean_Daily_Usage_Hours": 5.364077669902913,
+      "CI_Lower": 4.855572558987284,
+      "CI_Upper": 5.872582780818542,
+      "Group_N": 103,
+      "Small_Flag": ""
+    },
+    {
+      "Gender": "Non-Binary",
+      "Device_Type": "Tablet",
+      "Mean_Daily_Usage_Hours": 6.4,
+      "CI_Lower": null,
+      "CI_Upper": null,
+      "Group_N": 2,
+      "Small_Flag": "SMALL n (<30)"
+    },
+    {
+      "Gender": "Non-Binary",
+      "Device_Type": "Laptop/PC",
+      "Mean_Daily_Usage_Hours": 5.470588235294118,
+      "CI_Lower": null,
+      "CI_Upper": null,
+      "Group_N": 17,
+      "Small_Flag": "SMALL n (<30)"
+    },
+    {
+      "Gender": "Prefer not to say",
+      "Device_Type": "Smartphone",
+      "Mean_Daily_Usage_Hours": 5.082278481012659,
+      "CI_Lower": 4.497321252653446,
+      "CI_Upper": 5.667235709371871,
+      "Group_N": 79,
+      "Small_Flag": ""
+    },
+    {
+      "Gender": "Prefer not to say",
+      "Device_Type": "Tablet",
+      "Mean_Daily_Usage_Hours": 4.65,
+      "CI_Lower": null,
+      "CI_Upper": null,
+      "Group_N": 2,
+      "Small_Flag": "SMALL n (<30)"
+    },
+    {
+      "Gender": "Prefer not to say",
+      "Device_Type": "Laptop/PC",
+      "Mean_Daily_Usage_Hours": 7.324999999999999,
+      "CI_Lower": null,
+      "CI_Upper": null,
+      "Group_N": 12,
+      "Small_Flag": "SMALL n (<30)"
+    }
+  ],
+  "small_n_threshold": 30,
+  "ci_method": "normal 95%"
+}

@@ -1,0 +1,53 @@
+{
+  "chart": "late_night_impact",
+  "condition": "full",
+  "n_total": 4500,
+  "valid_n": {
+    "Late Night Usage": 4500,
+    "Overall Impact": 4500
+  },
+  "share_by_category": [
+    {
+      "category": "No",
+      "impact": "Beneficial",
+      "count": 1710,
+      "total": 1856,
+      "share": 0.9213362068965517
+    },
+    {
+      "category": "No",
+      "impact": "Neutral",
+      "count": 116,
+      "total": 1856,
+      "share": 0.0625
+    },
+    {
+      "category": "No",
+      "impact": "Negative",
+      "count": 30,
+      "total": 1856,
+      "share": 0.016163793103448277
+    },
+    {
+      "category": "Yes",
+      "impact": "Beneficial",
+      "count": 1971,
+      "total": 2644,
+      "share": 0.7454614220877458
+    },
+    {
+      "category": "Yes",
+      "impact": "Neutral",
+      "count": 538,
+      "total": 2644,
+      "share": 0.20347957639939485
+    },
+    {
+      "category": "Yes",
+      "impact": "Negative",
+      "count": 135,
+      "total": 2644,
+      "share": 0.0510590015128593
+    }
+  ]
+}

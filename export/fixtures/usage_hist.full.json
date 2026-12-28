@@ -1,0 +1,67 @@
+{
+  "chart": "usage_hist",
+  "condition": "full",
+  "n_total": 4500,
+  "n_valid": 4500,
+  "bin_spec": {
+    "maxbins": 20
+  },
+  "bins": [
+    {
+      "bin_label": "7 – 8",
+      "count": 297
+    },
+    {
+      "bin_label": "4 – 5",
+      "count": 846
+    },
+    {
+      "bin_label": "10 – 11",
+      "count": 104
+    },
+    {
+      "bin_label": "6 – 7",
+      "count": 458
+    },
+    {
+      "bin_label": "3 – 4",
+      "count": 834
+    },
+    {
+      "bin_label": "5 – 6",
+      "count": 639
+    },
+    {
+      "bin_label": "1 – 2",
+      "count": 143
+    },
+    {
+      "bin_label": "9 – 10",
+      "count": 138
+    },
+    {
+      "bin_label": "2 – 3",
+      "count": 618
+    },
+    {
+      "bin_label": "11 – 12",
+      "count": 70
+    },
+    {
+      "bin_label": "8 – 9",
+      "count": 226
+    },
+    {
+      "bin_label": "13 – 14",
+      "count": 81
+    },
+    {
+      "bin_label": "12 – 13",
+      "count": 45
+    },
+    {
+      "bin_label": "0 – 1",
+      "count": 1
+    }
+  ]
+}

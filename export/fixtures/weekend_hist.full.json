@@ -1,0 +1,61 @@
+{
+  "chart": "weekend_hist",
+  "condition": "full",
+  "n_total": 4500,
+  "n_valid": 4500,
+  "bin_spec": {
+    "width_hours": 0.5
+  },
+  "bins": [
+    {
+      "bin_start": 0.0,
+      "bin_end": 0.5,
+      "count": 126
+    },
+    {
+      "bin_start": 0.5,
+      "bin_end": 1.0,
+      "count": 379
+    },
+    {
+      "bin_start": 1.0,
+      "bin_end": 1.5,
+      "count": 893
+    },
+    {
+      "bin_start": 1.5,
+      "bin_end": 2.0,
+      "count": 1241
+    },
+    {
+      "bin_start": 2.0,
+      "bin_end": 2.5,
+      "count": 1075
+    },
+    {
+      "bin_start": 2.5,
+      "bin_end": 3.0,
+      "count": 565
+    },
+    {
+      "bin_start": 3.0,
+      "bin_end": 3.5,
+      "count": 184
+    },
+    {
+      "bin_start": 3.5,
+      "bin_end": 4.0,
+      "count": 32
+    },
+    {
+      "bin_start": 4.0,
+      "bin_end": 4.5,
+      "count": 4
+    },
+    {
+      "bin_start": 4.5,
+      "bin_end": 5.0,
+      "count": 1
+    }
+  ]
+}

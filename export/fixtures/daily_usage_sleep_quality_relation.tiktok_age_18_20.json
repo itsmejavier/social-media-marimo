@@ -1,0 +1,52 @@
+{
+  "chart": "daily_usage_sleep_quality_relation",
+  "condition": "tiktok_age_18_20",
+  "n_total": 687,
+  "n_valid": 687,
+  "pairwise_pearson": -0.6979174678618099,
+  "panel_group": "Sleep_Quality_Category",
+  "panel_counts": [
+    {
+      "Sleep_Quality_Category": "Excellent",
+      "count": 17
+    },
+    {
+      "Sleep_Quality_Category": "Good",
+      "count": 86
+    },
+    {
+      "Sleep_Quality_Category": "Neutral",
+      "count": 237
+    },
+    {
+      "Sleep_Quality_Category": "Poor",
+      "count": 189
+    },
+    {
+      "Sleep_Quality_Category": "Very Poor",
+      "count": 158
+    }
+  ],
+  "category_counts": [
+    {
+      "category": "Very Poor",
+      "count": 158
+    },
+    {
+      "category": "Poor",
+      "count": 189
+    },
+    {
+      "category": "Neutral",
+      "count": 237
+    },
+    {
+      "category": "Good",
+      "count": 86
+    },
+    {
+      "category": "Excellent",
+      "count": 17
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "config": {
+    "view": {
+      "continuousWidth": 300,
+      "continuousHeight": 300
+    },
+    "axis": {
+      "gridOpacity": 0.25
+    },
+    "background": "transparent"
+  },
+  "data": {
+    "name": "chart_rows"
+  },
+  "mark": {
+    "type": "rect"
+  },
+  "encoding": {
+    "color": {
+      "field": "r",
+      "scale": {
+        "domain": [
+          -1,
+          1
+        ],
+        "scheme": "purpleorange"
+      },
+      "title": "Correlation Coefficient",
+      "type": "quantitative"
+    },
+    "opacity": {
+      "condition": {
+        "param": "param_dad5aee8a2b2a94c",
+        "value": 1
+      },
+      "value": 0.75
+    },
+    "tooltip": [
+      {
+        "field": "row",
+        "title": "Row",
+        "type": "nominal"
+      },
+      {
+        "field": "column",
+        "title": "Column",
+        "type": "nominal"
+      },
+      {
+        "field": "label",
+        "title": "Correlation Coefficient",
+        "type": "nominal"
+      },
+      {
+        "field": "pairwise_n",
+        "format": ",d",
+        "title": "Pairwise Valid n",
+        "type": "quantitative"
+      }
+    ],
+    "x": {
+      "field": "column",
+      "sort": [
+        "Age",
+        "Daily Usage (hours)",
+        "Weekend Extra Hours",
+        "Sleep Duration (hours)",
+        "Sleep Quality Score",
+        "Perceived Stress Score",
+        "Mental Health Index",
+        "Academic Performance (GPA)"
+      ],
+      "title": null,
+      "type": "nominal"
+    },
+    "y": {
+      "field": "row",
+      "sort": [
+        "Age",
+        "Daily Usage (hours)",
+        "Weekend Extra Hours",
+        "Sleep Duration (hours)",
+        "Sleep Quality Score",
+        "Perceived Stress Score",
+        "Mental Health Index",
+        "Academic Performance (GPA)"
+      ],
+      "title": null,
+      "type": "nominal"
+    }
+  },
+  "height": 500,
+  "padding": 8,
+  "params": [
+    {
+      "name": "param_dad5aee8a2b2a94c",
+      "select": {
+        "type": "point",
+        "clear": "pointerout",
+        "on": "pointerover"
+      }
+    }
+  ],
+  "width": 500,
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json"
+}

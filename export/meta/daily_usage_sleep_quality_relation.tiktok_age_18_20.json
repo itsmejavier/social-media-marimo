@@ -1,0 +1,42 @@
+{
+  "chart": "daily_usage_sleep_quality_relation",
+  "condition": "tiktok_age_18_20",
+  "n_total": 687,
+  "columns": [
+    "Sleep_Quality_Score",
+    "Daily_Usage_Hours",
+    "Sleep_Quality_Category"
+  ],
+  "title": "Daily Usage and Sleep Quality",
+  "subtitle": [
+    "Observational association; not evidence of causality.",
+    "n = 687"
+  ],
+  "n_valid": 687,
+  "pairwise_pearson": -0.6979174678618099,
+  "shared_parameters": [
+    "nearest"
+  ],
+  "category_counts": [
+    {
+      "category": "Very Poor",
+      "count": 158
+    },
+    {
+      "category": "Poor",
+      "count": 189
+    },
+    {
+      "category": "Neutral",
+      "count": 237
+    },
+    {
+      "category": "Good",
+      "count": 86
+    },
+    {
+      "category": "Excellent",
+      "count": 17
+    }
+  ]
+}

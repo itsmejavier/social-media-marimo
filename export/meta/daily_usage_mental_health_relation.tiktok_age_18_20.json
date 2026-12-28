@@ -1,0 +1,21 @@
+{
+  "chart": "daily_usage_mental_health_relation",
+  "condition": "tiktok_age_18_20",
+  "n_total": 687,
+  "columns": [
+    "Mental_Health_Index",
+    "Daily_Usage_Hours",
+    "Age"
+  ],
+  "title": "Daily Usage and Mental Health Index",
+  "subtitle": [
+    "Observational association; not evidence of causality.",
+    "n = 687. LOESS trend line for all records."
+  ],
+  "n_valid": 687,
+  "pairwise_pearson": -0.8544517117336876,
+  "shared_parameters": [
+    "brush"
+  ],
+  "panel_group": "Age"
+}

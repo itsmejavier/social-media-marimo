@@ -1,0 +1,155 @@
+{
+  "chart": "platform_impact",
+  "condition": "full",
+  "n_total": 4500,
+  "n_valid": 4500,
+  "share_by_category": [
+    {
+      "category": "Instagram",
+      "impact": "Beneficial",
+      "count": 1193,
+      "total": 1453,
+      "share": 0.8210598761183757
+    },
+    {
+      "category": "Instagram",
+      "impact": "Neutral",
+      "count": 208,
+      "total": 1453,
+      "share": 0.14315209910529939
+    },
+    {
+      "category": "Instagram",
+      "impact": "Negative",
+      "count": 52,
+      "total": 1453,
+      "share": 0.035788024776324846
+    },
+    {
+      "category": "TikTok",
+      "impact": "Beneficial",
+      "count": 992,
+      "total": 1226,
+      "share": 0.8091353996737357
+    },
+    {
+      "category": "TikTok",
+      "impact": "Neutral",
+      "count": 186,
+      "total": 1226,
+      "share": 0.15171288743882544
+    },
+    {
+      "category": "TikTok",
+      "impact": "Negative",
+      "count": 48,
+      "total": 1226,
+      "share": 0.03915171288743882
+    },
+    {
+      "category": "YouTube",
+      "impact": "Beneficial",
+      "count": 681,
+      "total": 818,
+      "share": 0.8325183374083129
+    },
+    {
+      "category": "YouTube",
+      "impact": "Neutral",
+      "count": 104,
+      "total": 818,
+      "share": 0.1271393643031785
+    },
+    {
+      "category": "YouTube",
+      "impact": "Negative",
+      "count": 33,
+      "total": 818,
+      "share": 0.040342298288508556
+    },
+    {
+      "category": "Snapchat",
+      "impact": "Beneficial",
+      "count": 378,
+      "total": 472,
+      "share": 0.8008474576271186
+    },
+    {
+      "category": "Snapchat",
+      "impact": "Neutral",
+      "count": 77,
+      "total": 472,
+      "share": 0.163135593220339
+    },
+    {
+      "category": "Snapchat",
+      "impact": "Negative",
+      "count": 17,
+      "total": 472,
+      "share": 0.036016949152542374
+    },
+    {
+      "category": "Reddit",
+      "impact": "Beneficial",
+      "count": 188,
+      "total": 229,
+      "share": 0.8209606986899564
+    },
+    {
+      "category": "Reddit",
+      "impact": "Neutral",
+      "count": 31,
+      "total": 229,
+      "share": 0.13537117903930132
+    },
+    {
+      "category": "Reddit",
+      "impact": "Negative",
+      "count": 10,
+      "total": 229,
+      "share": 0.043668122270742356
+    },
+    {
+      "category": "X (Twitter)",
+      "impact": "Beneficial",
+      "count": 174,
+      "total": 206,
+      "share": 0.8446601941747572
+    },
+    {
+      "category": "X (Twitter)",
+      "impact": "Neutral",
+      "count": 28,
+      "total": 206,
+      "share": 0.13592233009708737
+    },
+    {
+      "category": "X (Twitter)",
+      "impact": "Negative",
+      "count": 4,
+      "total": 206,
+      "share": 0.019417475728155338
+    },
+    {
+      "category": "LinkedIn",
+      "impact": "Beneficial",
+      "count": 75,
+      "total": 96,
+      "share": 0.78125
+    },
+    {
+      "category": "LinkedIn",
+      "impact": "Neutral",
+      "count": 20,
+      "total": 96,
+      "share": 0.20833333333333334
+    },
+    {
+      "category": "LinkedIn",
+      "impact": "Negative",
+      "count": 1,
+      "total": 96,
+      "share": 0.010416666666666666
+    }
+  ]
+}

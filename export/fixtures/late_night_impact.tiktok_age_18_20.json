@@ -1,0 +1,53 @@
+{
+  "chart": "late_night_impact",
+  "condition": "tiktok_age_18_20",
+  "n_total": 687,
+  "valid_n": {
+    "Late Night Usage": 687,
+    "Overall Impact": 687
+  },
+  "share_by_category": [
+    {
+      "category": "No",
+      "impact": "Beneficial",
+      "count": 263,
+      "total": 295,
+      "share": 0.8915254237288136
+    },
+    {
+      "category": "No",
+      "impact": "Neutral",
+      "count": 24,
+      "total": 295,
+      "share": 0.08135593220338982
+    },
+    {
+      "category": "No",
+      "impact": "Negative",
+      "count": 8,
+      "total": 295,
+      "share": 0.02711864406779661
+    },
+    {
+      "category": "Yes",
+      "impact": "Beneficial",
+      "count": 287,
+      "total": 392,
+      "share": 0.7321428571428571
+    },
+    {
+      "category": "Yes",
+      "impact": "Neutral",
+      "count": 84,
+      "total": 392,
+      "share": 0.21428571428571427
+    },
+    {
+      "category": "Yes",
+      "impact": "Negative",
+      "count": 21,
+      "total": 392,
+      "share": 0.05357142857142857
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "chart": "weekend_hist",
+  "condition": "full",
+  "n_total": 4500,
+  "columns": [
+    "Weekend_Extra_Hours"
+  ],
+  "title": "Weekend Extra Hours Distribution",
+  "subtitle": [
+    "Histogram with 0.5-hour bin width.",
+    "n = 4,500"
+  ],
+  "n_valid": 4500,
+  "bin": {
+    "method": "fixed",
+    "width_hours": 0.5
+  }
+}

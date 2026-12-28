@@ -1,0 +1,38 @@
+{
+  "chart": "daily_usage_gpa_relation",
+  "condition": "full",
+  "n_total": 4500,
+  "n_valid": 4415,
+  "pairwise_pearson": -0.7100570097787985,
+  "panel_group": "Primary_Platform",
+  "panel_counts": [
+    {
+      "Primary_Platform": "Instagram",
+      "count": 1453
+    },
+    {
+      "Primary_Platform": "LinkedIn",
+      "count": 96
+    },
+    {
+      "Primary_Platform": "Reddit",
+      "count": 229
+    },
+    {
+      "Primary_Platform": "Snapchat",
+      "count": 472
+    },
+    {
+      "Primary_Platform": "TikTok",
+      "count": 1226
+    },
+    {
+      "Primary_Platform": "X (Twitter)",
+      "count": 206
+    },
+    {
+      "Primary_Platform": "YouTube",
+      "count": 818
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "chart": "impact_by_usage",
+  "condition": "full",
+  "n_total": 4500,
+  "columns": [
+    "Daily_Usage_Category",
+    "Overall_Impact"
+  ],
+  "title": "Overall Impact by Daily Usage Category",
+  "subtitle": [
+    "Compared by daily usage category; observational data, not causal evidence.",
+    "n = 4,500"
+  ],
+  "n_valid": 4500
+}

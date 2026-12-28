@@ -1,0 +1,15 @@
+{
+  "chart": "platform_impact",
+  "condition": "full",
+  "n_total": 4500,
+  "columns": [
+    "Primary_Platform",
+    "Overall_Impact"
+  ],
+  "title": "Overall Impact by Primary Platform",
+  "subtitle": [
+    "Compared by primary platform; observational data, not causal evidence.",
+    "n = 4,500"
+  ],
+  "n_valid": 4500
+}

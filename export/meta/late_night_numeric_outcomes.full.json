@@ -1,0 +1,110 @@
+{
+  "chart": "late_night_numeric_outcomes",
+  "condition": "full",
+  "n_total": 4500,
+  "columns": [
+    "Late_Night_Usage",
+    "Sleep_Duration_Hours",
+    "Mental_Health_Index",
+    "Perceived_Stress_Score",
+    "Academic_Performance_GPA"
+  ],
+  "data_format": "wide",
+  "title": "Outcomes Compared by Late-Night Usage",
+  "subtitle": [
+    "Compared by late-night usage; observational data, not causal evidence.",
+    "Valid n (of 4,500): Sleep Duration 4,500; Mental Health Index 4,500; Perceived Stress Score 4,454; Academic Performance 4,415"
+  ],
+  "valid_n": {
+    "Sleep Duration (hours)": 4500,
+    "Mental Health Index": 4500,
+    "Perceived Stress Score": 4454,
+    "Academic Performance (GPA)": 4415
+  },
+  "groups": [
+    {
+      "Lookup_Key": "Sleep Duration (hours)|No",
+      "Group_Label": "No (n = 1,856)",
+      "Group_Order": 0
+    },
+    {
+      "Lookup_Key": "Mental Health Index|No",
+      "Group_Label": "No (n = 1,856)",
+      "Group_Order": 0
+    },
+    {
+      "Lookup_Key": "Perceived Stress Score|No",
+      "Group_Label": "No (n = 1,841)",
+      "Group_Order": 0
+    },
+    {
+      "Lookup_Key": "Academic Performance (GPA)|No",
+      "Group_Label": "No (n = 1,824)",
+      "Group_Order": 0
+    },
+    {
+      "Lookup_Key": "Sleep Duration (hours)|Yes",
+      "Group_Label": "Yes (n = 2,644)",
+      "Group_Order": 1
+    },
+    {
+      "Lookup_Key": "Mental Health Index|Yes",
+      "Group_Label": "Yes (n = 2,644)",
+      "Group_Order": 1
+    },
+    {
+      "Lookup_Key": "Perceived Stress Score|Yes",
+      "Group_Label": "Yes (n = 2,613)",
+      "Group_Order": 1
+    },
+    {
+      "Lookup_Key": "Academic Performance (GPA)|Yes",
+      "Group_Label": "Yes (n = 2,591)",
+      "Group_Order": 1
+    }
+  ],
+  "datasets": {
+    "group_counts": [
+      {
+        "Lookup_Key": "Sleep Duration (hours)|No",
+        "Group_Label": "No (n = 1,856)",
+        "Group_Order": 0
+      },
+      {
+        "Lookup_Key": "Mental Health Index|No",
+        "Group_Label": "No (n = 1,856)",
+        "Group_Order": 0
+      },
+      {
+        "Lookup_Key": "Perceived Stress Score|No",
+        "Group_Label": "No (n = 1,841)",
+        "Group_Order": 0
+      },
+      {
+        "Lookup_Key": "Academic Performance (GPA)|No",
+        "Group_Label": "No (n = 1,824)",
+        "Group_Order": 0
+      },
+      {
+        "Lookup_Key": "Sleep Duration (hours)|Yes",
+        "Group_Label": "Yes (n = 2,644)",
+        "Group_Order": 1
+      },
+      {
+        "Lookup_Key": "Mental Health Index|Yes",
+        "Group_Label": "Yes (n = 2,644)",
+        "Group_Order": 1
+      },
+      {
+        "Lookup_Key": "Perceived Stress Score|Yes",
+        "Group_Label": "Yes (n = 2,613)",
+        "Group_Order": 1
+      },
+      {
+        "Lookup_Key": "Academic Performance (GPA)|Yes",
+        "Group_Label": "Yes (n = 2,591)",
+        "Group_Order": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "chart": "usage_hist",
+  "condition": "tiktok_age_18_20",
+  "n_total": 687,
+  "columns": [
+    "Daily_Usage_Hours"
+  ],
+  "title": "Daily Usage Hours Distribution",
+  "subtitle": [
+    "n = 687"
+  ],
+  "n_valid": 687,
+  "bin": {
+    "method": "maxbins",
+    "maxbins": 20
+  }
+}

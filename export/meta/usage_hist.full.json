@@ -1,0 +1,17 @@
+{
+  "chart": "usage_hist",
+  "condition": "full",
+  "n_total": 4500,
+  "columns": [
+    "Daily_Usage_Hours"
+  ],
+  "title": "Daily Usage Hours Distribution",
+  "subtitle": [
+    "n = 4,500"
+  ],
+  "n_valid": 4500,
+  "bin": {
+    "method": "maxbins",
+    "maxbins": 20
+  }
+}

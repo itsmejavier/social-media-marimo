@@ -1,0 +1,22 @@
+{
+  "chart": "daily_usage_sleep_duration_relation",
+  "condition": "tiktok_age_18_20",
+  "n_total": 687,
+  "n_valid": 687,
+  "pairwise_pearson": -0.7364662557548821,
+  "panel_group": "Age",
+  "panel_counts": [
+    {
+      "Age": 18,
+      "count": 269
+    },
+    {
+      "Age": 19,
+      "count": 241
+    },
+    {
+      "Age": 20,
+      "count": 177
+    }
+  ]
+}

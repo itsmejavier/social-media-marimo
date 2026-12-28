@@ -1,0 +1,29 @@
+{
+  "chart": "platform_impact",
+  "condition": "tiktok_age_18_20",
+  "n_total": 687,
+  "n_valid": 687,
+  "share_by_category": [
+    {
+      "category": "TikTok",
+      "impact": "Beneficial",
+      "count": 550,
+      "total": 687,
+      "share": 0.8005822416302766
+    },
+    {
+      "category": "TikTok",
+      "impact": "Neutral",
+      "count": 108,
+      "total": 687,
+      "share": 0.1572052401746725
+    },
+    {
+      "category": "TikTok",
+      "impact": "Negative",
+      "count": 29,
+      "total": 687,
+      "share": 0.042212518195050945
+    }
+  ]
+}

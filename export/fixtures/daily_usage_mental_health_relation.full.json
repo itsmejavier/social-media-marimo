@@ -1,0 +1,58 @@
+{
+  "chart": "daily_usage_mental_health_relation",
+  "condition": "full",
+  "n_total": 4500,
+  "n_valid": 4500,
+  "pairwise_pearson": -0.8499077942620483,
+  "panel_group": "Age",
+  "panel_counts": [
+    {
+      "Age": 15,
+      "count": 164
+    },
+    {
+      "Age": 16,
+      "count": 340
+    },
+    {
+      "Age": 17,
+      "count": 716
+    },
+    {
+      "Age": 18,
+      "count": 1028
+    },
+    {
+      "Age": 19,
+      "count": 902
+    },
+    {
+      "Age": 20,
+      "count": 630
+    },
+    {
+      "Age": 21,
+      "count": 356
+    },
+    {
+      "Age": 22,
+      "count": 178
+    },
+    {
+      "Age": 23,
+      "count": 85
+    },
+    {
+      "Age": 24,
+      "count": 50
+    },
+    {
+      "Age": 25,
+      "count": 22
+    },
+    {
+      "Age": 26,
+      "count": 29
+    }
+  ]
+}

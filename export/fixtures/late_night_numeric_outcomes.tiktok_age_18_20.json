@@ -1,0 +1,153 @@
+{
+  "chart": "late_night_numeric_outcomes",
+  "condition": "tiktok_age_18_20",
+  "n_total": 687,
+  "data_format": "wide",
+  "quartile_method": "linear",
+  "whisker_rule": "Tukey 1.5 IQR",
+  "outliers_included": true,
+  "valid_n": {
+    "Sleep Duration (hours)": 687,
+    "Mental Health Index": 687,
+    "Perceived Stress Score": 683,
+    "Academic Performance (GPA)": 670
+  },
+  "boxplots": [
+    {
+      "outcome": "Sleep_Duration_Hours",
+      "outcome_label": "Sleep Duration (hours)",
+      "groups": [
+        {
+          "n": 295,
+          "median": 7.1,
+          "q1": 6.4,
+          "q3": 7.8,
+          "whisker": {
+            "low": 4.4,
+            "high": 9.7
+          },
+          "outlier_count": 6,
+          "category": "No",
+          "outcome": "Sleep_Duration_Hours",
+          "outcome_label": "Sleep Duration (hours)"
+        },
+        {
+          "n": 392,
+          "median": 6.4,
+          "q1": 5.6,
+          "q3": 7.2,
+          "whisker": {
+            "low": 3.5,
+            "high": 9.4
+          },
+          "outlier_count": 4,
+          "category": "Yes",
+          "outcome": "Sleep_Duration_Hours",
+          "outcome_label": "Sleep Duration (hours)"
+        }
+      ]
+    },
+    {
+      "outcome": "Mental_Health_Index",
+      "outcome_label": "Mental Health Index",
+      "groups": [
+        {
+          "n": 295,
+          "median": 86.0,
+          "q1": 78.0,
+          "q3": 92.0,
+          "whisker": {
+            "low": 58.0,
+            "high": 98.0
+          },
+          "outlier_count": 9,
+          "category": "No",
+          "outcome": "Mental_Health_Index",
+          "outcome_label": "Mental Health Index"
+        },
+        {
+          "n": 392,
+          "median": 78.0,
+          "q1": 69.0,
+          "q3": 86.0,
+          "whisker": {
+            "low": 44.0,
+            "high": 98.0
+          },
+          "outlier_count": 8,
+          "category": "Yes",
+          "outcome": "Mental_Health_Index",
+          "outcome_label": "Mental Health Index"
+        }
+      ]
+    },
+    {
+      "outcome": "Perceived_Stress_Score",
+      "outcome_label": "Perceived Stress Score",
+      "groups": [
+        {
+          "n": 293,
+          "median": 11.0,
+          "q1": 7.0,
+          "q3": 15.0,
+          "whisker": {
+            "low": 0.0,
+            "high": 27.0
+          },
+          "outlier_count": 9,
+          "category": "No",
+          "outcome": "Perceived_Stress_Score",
+          "outcome_label": "Perceived Stress Score"
+        },
+        {
+          "n": 390,
+          "median": 15.0,
+          "q1": 10.0,
+          "q3": 19.0,
+          "whisker": {
+            "low": 0.0,
+            "high": 32.0
+          },
+          "outlier_count": 7,
+          "category": "Yes",
+          "outcome": "Perceived_Stress_Score",
+          "outcome_label": "Perceived Stress Score"
+        }
+      ]
+    },
+    {
+      "outcome": "Academic_Performance_GPA",
+      "outcome_label": "Academic Performance (GPA)",
+      "groups": [
+        {
+          "n": 288,
+          "median": 3.57,
+          "q1": 3.29,
+          "q3": 3.8024999999999998,
+          "whisker": {
+            "low": 2.57,
+            "high": 4.0
+          },
+          "outlier_count": 6,
+          "category": "No",
+          "outcome": "Academic_Performance_GPA",
+          "outcome_label": "Academic Performance (GPA)"
+        },
+        {
+          "n": 382,
+          "median": 3.37,
+          "q1": 3.0925,
+          "q3": 3.61,
+          "whisker": {
+            "low": 2.34,
+            "high": 4.0
+          },
+          "outlier_count": 5,
+          "category": "Yes",
+          "outcome": "Academic_Performance_GPA",
+          "outcome_label": "Academic Performance (GPA)"
+        }
+      ]
+    }
+  ]
+}

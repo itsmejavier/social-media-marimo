@@ -1,0 +1,793 @@
+{
+  "schema_version": "8C-3",
+  "library_versions": {
+    "vega": "6.2.0",
+    "vega_lite": "6.4.1",
+    "vega_embed": "7.0.2",
+    "vl_convert": "1.9.0"
+  },
+  "conditions": {
+    "full": 4500,
+    "tiktok_age_18_20": 687
+  },
+  "backend_sql_contract": {
+    "filter_scope": "Apply the same validated global filters before each aggregation.",
+    "gender_and_device": {
+      "group_by": [
+        "Gender",
+        "Device_Type"
+      ],
+      "Group_N": "count(Daily_Usage_Hours)",
+      "mean": "avg(Daily_Usage_Hours)",
+      "sample_standard_deviation": "stddev_samp(Daily_Usage_Hours)",
+      "ci_lower": "avg(Daily_Usage_Hours) - 1.96 * stddev_samp(Daily_Usage_Hours) / sqrt(count(Daily_Usage_Hours)); NULL when count < 30",
+      "ci_upper": "avg(Daily_Usage_Hours) + 1.96 * stddev_samp(Daily_Usage_Hours) / sqrt(count(Daily_Usage_Hours)); NULL when count < 30",
+      "small_flag": "SMALL n (<30) when Group_N < 30; otherwise empty string",
+      "count_panel": "sum(Group_N) grouped by Device_Type from the same 12-row summary"
+    },
+    "corr_chart": {
+      "r": "corr(x, y), which uses pairwise complete non-NULL observations",
+      "pairwise_n": "count(*) FILTER (WHERE x IS NOT NULL AND y IS NOT NULL)"
+    },
+    "kpi": {
+      "records": "count(*) after all selected filters",
+      "total_records": "count(*) from the clean source without filters",
+      "daily_usage_mean": "avg(Daily_Usage_Hours)",
+      "daily_usage_median": "percentile_cont(0.5) WITHIN GROUP (ORDER BY Daily_Usage_Hours)",
+      "stress_mean": "avg(Perceived_Stress_Score); valid n = count(Perceived_Stress_Score); missing = records - valid n",
+      "gpa_mean": "avg(Academic_Performance_GPA); valid n = count(Academic_Performance_GPA); missing = records - valid n",
+      "impact_share": "100.0 * count(*) FILTER (WHERE Overall_Impact = category) / NULLIF(records, 0)"
+    }
+  },
+  "charts": [
+    {
+      "name": "usage_hist",
+      "section": "Overview",
+      "spec_files": {
+        "full": "specs/usage_hist.vl.json",
+        "tiktok_age_18_20": "specs/usage_hist.vl.json"
+      },
+      "data_columns": [
+        "Daily_Usage_Hours"
+      ],
+      "primary_dataset": "chart_rows",
+      "required_datasets": [],
+      "dataset_sources": {
+        "chart_rows": "data.rows"
+      },
+      "shared_parameters": [],
+      "meta_fields": [
+        "bin",
+        "chart",
+        "columns",
+        "condition",
+        "n_total",
+        "n_valid",
+        "subtitle",
+        "title"
+      ],
+      "conditions": [
+        "full",
+        "tiktok_age_18_20"
+      ],
+      "data_files": {
+        "full": "data/usage_hist.full.json",
+        "tiktok_age_18_20": "data/usage_hist.tiktok_age_18_20.json"
+      },
+      "meta_files": {
+        "full": "meta/usage_hist.full.json",
+        "tiktok_age_18_20": "meta/usage_hist.tiktok_age_18_20.json"
+      },
+      "fixture_files": {
+        "full": "fixtures/usage_hist.full.json",
+        "tiktok_age_18_20": "fixtures/usage_hist.tiktok_age_18_20.json"
+      }
+    },
+    {
+      "name": "daily_usage_gpa_relation",
+      "section": "Usage and Outcomes",
+      "spec_files": {
+        "full": "specs/daily_usage_gpa_relation.vl.json",
+        "tiktok_age_18_20": "specs/daily_usage_gpa_relation.vl.json"
+      },
+      "data_columns": [
+        "Academic_Performance_GPA",
+        "Daily_Usage_Hours",
+        "Age",
+        "Primary_Platform"
+      ],
+      "primary_dataset": "chart_rows",
+      "required_datasets": [],
+      "dataset_sources": {
+        "chart_rows": "data.rows"
+      },
+      "shared_parameters": [
+        "brush"
+      ],
+      "meta_fields": [
+        "chart",
+        "columns",
+        "condition",
+        "n_total",
+        "n_valid",
+        "pairwise_pearson",
+        "panel_group",
+        "shared_parameters",
+        "subtitle",
+        "title"
+      ],
+      "conditions": [
+        "full",
+        "tiktok_age_18_20"
+      ],
+      "data_files": {
+        "full": "data/daily_usage_gpa_relation.full.json",
+        "tiktok_age_18_20": "data/daily_usage_gpa_relation.tiktok_age_18_20.json"
+      },
+      "meta_files": {
+        "full": "meta/daily_usage_gpa_relation.full.json",
+        "tiktok_age_18_20": "meta/daily_usage_gpa_relation.tiktok_age_18_20.json"
+      },
+      "fixture_files": {
+        "full": "fixtures/daily_usage_gpa_relation.full.json",
+        "tiktok_age_18_20": "fixtures/daily_usage_gpa_relation.tiktok_age_18_20.json"
+      }
+    },
+    {
+      "name": "daily_usage_sleep_duration_relation",
+      "section": "Usage and Outcomes",
+      "spec_files": {
+        "full": "specs/daily_usage_sleep_duration_relation.vl.json",
+        "tiktok_age_18_20": "specs/daily_usage_sleep_duration_relation.vl.json"
+      },
+      "data_columns": [
+        "Sleep_Duration_Hours",
+        "Daily_Usage_Hours",
+        "Age"
+      ],
+      "primary_dataset": "chart_rows",
+      "required_datasets": [],
+      "dataset_sources": {
+        "chart_rows": "data.rows"
+      },
+      "shared_parameters": [
+        "brush"
+      ],
+      "meta_fields": [
+        "chart",
+        "columns",
+        "condition",
+        "n_total",
+        "n_valid",
+        "pairwise_pearson",
+        "panel_group",
+        "shared_parameters",
+        "subtitle",
+        "title"
+      ],
+      "conditions": [
+        "full",
+        "tiktok_age_18_20"
+      ],
+      "data_files": {
+        "full": "data/daily_usage_sleep_duration_relation.full.json",
+        "tiktok_age_18_20": "data/daily_usage_sleep_duration_relation.tiktok_age_18_20.json"
+      },
+      "meta_files": {
+        "full": "meta/daily_usage_sleep_duration_relation.full.json",
+        "tiktok_age_18_20": "meta/daily_usage_sleep_duration_relation.tiktok_age_18_20.json"
+      },
+      "fixture_files": {
+        "full": "fixtures/daily_usage_sleep_duration_relation.full.json",
+        "tiktok_age_18_20": "fixtures/daily_usage_sleep_duration_relation.tiktok_age_18_20.json"
+      }
+    },
+    {
+      "name": "daily_usage_mental_health_relation",
+      "section": "Usage and Outcomes",
+      "spec_files": {
+        "full": "specs/daily_usage_mental_health_relation.vl.json",
+        "tiktok_age_18_20": "specs/daily_usage_mental_health_relation.vl.json"
+      },
+      "data_columns": [
+        "Mental_Health_Index",
+        "Daily_Usage_Hours",
+        "Age"
+      ],
+      "primary_dataset": "chart_rows",
+      "required_datasets": [],
+      "dataset_sources": {
+        "chart_rows": "data.rows"
+      },
+      "shared_parameters": [
+        "brush"
+      ],
+      "meta_fields": [
+        "chart",
+        "columns",
+        "condition",
+        "n_total",
+        "n_valid",
+        "pairwise_pearson",
+        "panel_group",
+        "shared_parameters",
+        "subtitle",
+        "title"
+      ],
+      "conditions": [
+        "full",
+        "tiktok_age_18_20"
+      ],
+      "data_files": {
+        "full": "data/daily_usage_mental_health_relation.full.json",
+        "tiktok_age_18_20": "data/daily_usage_mental_health_relation.tiktok_age_18_20.json"
+      },
+      "meta_files": {
+        "full": "meta/daily_usage_mental_health_relation.full.json",
+        "tiktok_age_18_20": "meta/daily_usage_mental_health_relation.tiktok_age_18_20.json"
+      },
+      "fixture_files": {
+        "full": "fixtures/daily_usage_mental_health_relation.full.json",
+        "tiktok_age_18_20": "fixtures/daily_usage_mental_health_relation.tiktok_age_18_20.json"
+      }
+    },
+    {
+      "name": "impact_by_usage",
+      "section": "Usage and Outcomes",
+      "spec_files": {
+        "full": "specs/impact_by_usage.vl.json",
+        "tiktok_age_18_20": "specs/impact_by_usage.vl.json"
+      },
+      "data_columns": [
+        "Daily_Usage_Category",
+        "Overall_Impact"
+      ],
+      "primary_dataset": "chart_rows",
+      "required_datasets": [],
+      "dataset_sources": {
+        "chart_rows": "data.rows"
+      },
+      "shared_parameters": [],
+      "meta_fields": [
+        "chart",
+        "columns",
+        "condition",
+        "n_total",
+        "n_valid",
+        "subtitle",
+        "title"
+      ],
+      "conditions": [
+        "full",
+        "tiktok_age_18_20"
+      ],
+      "data_files": {
+        "full": "data/impact_by_usage.full.json",
+        "tiktok_age_18_20": "data/impact_by_usage.tiktok_age_18_20.json"
+      },
+      "meta_files": {
+        "full": "meta/impact_by_usage.full.json",
+        "tiktok_age_18_20": "meta/impact_by_usage.tiktok_age_18_20.json"
+      },
+      "fixture_files": {
+        "full": "fixtures/impact_by_usage.full.json",
+        "tiktok_age_18_20": "fixtures/impact_by_usage.tiktok_age_18_20.json"
+      }
+    },
+    {
+      "name": "outcome_distributions_by_usage",
+      "section": "Usage and Outcomes",
+      "spec_files": {
+        "full": "specs/outcome_distributions_by_usage.vl.json",
+        "tiktok_age_18_20": "specs/outcome_distributions_by_usage.vl.json"
+      },
+      "data_columns": [
+        "Daily_Usage_Category",
+        "Sleep_Duration_Hours",
+        "Mental_Health_Index",
+        "Perceived_Stress_Score",
+        "Academic_Performance_GPA"
+      ],
+      "primary_dataset": "chart_rows",
+      "required_datasets": [
+        "group_counts"
+      ],
+      "dataset_sources": {
+        "chart_rows": "data.rows",
+        "group_counts": "meta.datasets.group_counts"
+      },
+      "shared_parameters": [],
+      "meta_fields": [
+        "chart",
+        "columns",
+        "condition",
+        "data_format",
+        "datasets",
+        "groups",
+        "n_total",
+        "subtitle",
+        "title",
+        "valid_n"
+      ],
+      "conditions": [
+        "full",
+        "tiktok_age_18_20"
+      ],
+      "data_files": {
+        "full": "data/outcome_distributions_by_usage.full.json",
+        "tiktok_age_18_20": "data/outcome_distributions_by_usage.tiktok_age_18_20.json"
+      },
+      "meta_files": {
+        "full": "meta/outcome_distributions_by_usage.full.json",
+        "tiktok_age_18_20": "meta/outcome_distributions_by_usage.tiktok_age_18_20.json"
+      },
+      "fixture_files": {
+        "full": "fixtures/outcome_distributions_by_usage.full.json",
+        "tiktok_age_18_20": "fixtures/outcome_distributions_by_usage.tiktok_age_18_20.json"
+      }
+    },
+    {
+      "name": "late_night_impact",
+      "section": "Late-Night Usage",
+      "spec_files": {
+        "full": "specs/late_night_impact.vl.json",
+        "tiktok_age_18_20": "specs/late_night_impact.vl.json"
+      },
+      "data_columns": [
+        "Late_Night_Usage",
+        "Overall_Impact"
+      ],
+      "primary_dataset": "chart_rows",
+      "required_datasets": [],
+      "dataset_sources": {
+        "chart_rows": "data.rows"
+      },
+      "shared_parameters": [],
+      "meta_fields": [
+        "chart",
+        "columns",
+        "condition",
+        "n_total",
+        "subtitle",
+        "title",
+        "valid_n"
+      ],
+      "conditions": [
+        "full",
+        "tiktok_age_18_20"
+      ],
+      "data_files": {
+        "full": "data/late_night_impact.full.json",
+        "tiktok_age_18_20": "data/late_night_impact.tiktok_age_18_20.json"
+      },
+      "meta_files": {
+        "full": "meta/late_night_impact.full.json",
+        "tiktok_age_18_20": "meta/late_night_impact.tiktok_age_18_20.json"
+      },
+      "fixture_files": {
+        "full": "fixtures/late_night_impact.full.json",
+        "tiktok_age_18_20": "fixtures/late_night_impact.tiktok_age_18_20.json"
+      }
+    },
+    {
+      "name": "late_night_numeric_outcomes",
+      "section": "Late-Night Usage",
+      "spec_files": {
+        "full": "specs/late_night_numeric_outcomes.vl.json",
+        "tiktok_age_18_20": "specs/late_night_numeric_outcomes.vl.json"
+      },
+      "data_columns": [
+        "Late_Night_Usage",
+        "Sleep_Duration_Hours",
+        "Mental_Health_Index",
+        "Perceived_Stress_Score",
+        "Academic_Performance_GPA"
+      ],
+      "primary_dataset": "chart_rows",
+      "required_datasets": [
+        "group_counts"
+      ],
+      "dataset_sources": {
+        "chart_rows": "data.rows",
+        "group_counts": "meta.datasets.group_counts"
+      },
+      "shared_parameters": [],
+      "meta_fields": [
+        "chart",
+        "columns",
+        "condition",
+        "data_format",
+        "datasets",
+        "groups",
+        "n_total",
+        "subtitle",
+        "title",
+        "valid_n"
+      ],
+      "conditions": [
+        "full",
+        "tiktok_age_18_20"
+      ],
+      "data_files": {
+        "full": "data/late_night_numeric_outcomes.full.json",
+        "tiktok_age_18_20": "data/late_night_numeric_outcomes.tiktok_age_18_20.json"
+      },
+      "meta_files": {
+        "full": "meta/late_night_numeric_outcomes.full.json",
+        "tiktok_age_18_20": "meta/late_night_numeric_outcomes.tiktok_age_18_20.json"
+      },
+      "fixture_files": {
+        "full": "fixtures/late_night_numeric_outcomes.full.json",
+        "tiktok_age_18_20": "fixtures/late_night_numeric_outcomes.tiktok_age_18_20.json"
+      }
+    },
+    {
+      "name": "platform_impact",
+      "section": "Segments",
+      "spec_files": {
+        "full": "specs/platform_impact.vl.json",
+        "tiktok_age_18_20": "specs/platform_impact.vl.json"
+      },
+      "data_columns": [
+        "Primary_Platform",
+        "Overall_Impact"
+      ],
+      "primary_dataset": "chart_rows",
+      "required_datasets": [],
+      "dataset_sources": {
+        "chart_rows": "data.rows"
+      },
+      "shared_parameters": [],
+      "meta_fields": [
+        "chart",
+        "columns",
+        "condition",
+        "n_total",
+        "n_valid",
+        "subtitle",
+        "title"
+      ],
+      "conditions": [
+        "full",
+        "tiktok_age_18_20"
+      ],
+      "data_files": {
+        "full": "data/platform_impact.full.json",
+        "tiktok_age_18_20": "data/platform_impact.tiktok_age_18_20.json"
+      },
+      "meta_files": {
+        "full": "meta/platform_impact.full.json",
+        "tiktok_age_18_20": "meta/platform_impact.tiktok_age_18_20.json"
+      },
+      "fixture_files": {
+        "full": "fixtures/platform_impact.full.json",
+        "tiktok_age_18_20": "fixtures/platform_impact.tiktok_age_18_20.json"
+      }
+    },
+    {
+      "name": "academic_and_platform_comp",
+      "section": "Segments",
+      "spec_files": {
+        "full": "specs/academic_and_platform_comp.vl.json",
+        "tiktok_age_18_20": "specs/academic_and_platform_comp.vl.json"
+      },
+      "data_columns": [
+        "Primary_Platform",
+        "Academic_Level"
+      ],
+      "primary_dataset": "chart_rows",
+      "required_datasets": [],
+      "dataset_sources": {
+        "chart_rows": "data.rows"
+      },
+      "shared_parameters": [],
+      "meta_fields": [
+        "chart",
+        "columns",
+        "condition",
+        "n_total",
+        "n_valid",
+        "small_n_threshold",
+        "subtitle",
+        "title"
+      ],
+      "conditions": [
+        "full",
+        "tiktok_age_18_20"
+      ],
+      "data_files": {
+        "full": "data/academic_and_platform_comp.full.json",
+        "tiktok_age_18_20": "data/academic_and_platform_comp.tiktok_age_18_20.json"
+      },
+      "meta_files": {
+        "full": "meta/academic_and_platform_comp.full.json",
+        "tiktok_age_18_20": "meta/academic_and_platform_comp.tiktok_age_18_20.json"
+      },
+      "fixture_files": {
+        "full": "fixtures/academic_and_platform_comp.full.json",
+        "tiktok_age_18_20": "fixtures/academic_and_platform_comp.tiktok_age_18_20.json"
+      }
+    },
+    {
+      "name": "stress_by_comparison",
+      "section": "Segments",
+      "spec_files": {
+        "full": "specs/stress_by_comparison.vl.json",
+        "tiktok_age_18_20": "specs/stress_by_comparison.vl.json"
+      },
+      "data_columns": [
+        "Social_Comparison_Frequency",
+        "Perceived_Stress_Score"
+      ],
+      "primary_dataset": "chart_rows",
+      "required_datasets": [
+        "group_counts"
+      ],
+      "dataset_sources": {
+        "chart_rows": "data.rows",
+        "group_counts": "meta.datasets.group_counts"
+      },
+      "shared_parameters": [],
+      "meta_fields": [
+        "chart",
+        "columns",
+        "condition",
+        "datasets",
+        "groups",
+        "n_total",
+        "subtitle",
+        "title",
+        "valid_n"
+      ],
+      "conditions": [
+        "full",
+        "tiktok_age_18_20"
+      ],
+      "data_files": {
+        "full": "data/stress_by_comparison.full.json",
+        "tiktok_age_18_20": "data/stress_by_comparison.tiktok_age_18_20.json"
+      },
+      "meta_files": {
+        "full": "meta/stress_by_comparison.full.json",
+        "tiktok_age_18_20": "meta/stress_by_comparison.tiktok_age_18_20.json"
+      },
+      "fixture_files": {
+        "full": "fixtures/stress_by_comparison.full.json",
+        "tiktok_age_18_20": "fixtures/stress_by_comparison.tiktok_age_18_20.json"
+      }
+    },
+    {
+      "name": "daily_usage_sleep_quality_relation",
+      "section": "Segments",
+      "spec_files": {
+        "full": "specs/daily_usage_sleep_quality_relation.vl.json",
+        "tiktok_age_18_20": "specs/daily_usage_sleep_quality_relation.vl.json"
+      },
+      "data_columns": [
+        "Sleep_Quality_Score",
+        "Daily_Usage_Hours",
+        "Sleep_Quality_Category"
+      ],
+      "primary_dataset": "chart_rows",
+      "required_datasets": [],
+      "dataset_sources": {
+        "chart_rows": "data.rows"
+      },
+      "shared_parameters": [
+        "nearest"
+      ],
+      "meta_fields": [
+        "category_counts",
+        "chart",
+        "columns",
+        "condition",
+        "n_total",
+        "n_valid",
+        "pairwise_pearson",
+        "shared_parameters",
+        "subtitle",
+        "title"
+      ],
+      "conditions": [
+        "full",
+        "tiktok_age_18_20"
+      ],
+      "data_files": {
+        "full": "data/daily_usage_sleep_quality_relation.full.json",
+        "tiktok_age_18_20": "data/daily_usage_sleep_quality_relation.tiktok_age_18_20.json"
+      },
+      "meta_files": {
+        "full": "meta/daily_usage_sleep_quality_relation.full.json",
+        "tiktok_age_18_20": "meta/daily_usage_sleep_quality_relation.tiktok_age_18_20.json"
+      },
+      "fixture_files": {
+        "full": "fixtures/daily_usage_sleep_quality_relation.full.json",
+        "tiktok_age_18_20": "fixtures/daily_usage_sleep_quality_relation.tiktok_age_18_20.json"
+      }
+    },
+    {
+      "name": "weekend_hist",
+      "section": "Drill-Down",
+      "spec_files": {
+        "full": "specs/weekend_hist.vl.json",
+        "tiktok_age_18_20": "specs/weekend_hist.vl.json"
+      },
+      "data_columns": [
+        "Weekend_Extra_Hours"
+      ],
+      "primary_dataset": "chart_rows",
+      "required_datasets": [],
+      "dataset_sources": {
+        "chart_rows": "data.rows"
+      },
+      "shared_parameters": [],
+      "meta_fields": [
+        "bin",
+        "chart",
+        "columns",
+        "condition",
+        "n_total",
+        "n_valid",
+        "subtitle",
+        "title"
+      ],
+      "conditions": [
+        "full",
+        "tiktok_age_18_20"
+      ],
+      "data_files": {
+        "full": "data/weekend_hist.full.json",
+        "tiktok_age_18_20": "data/weekend_hist.tiktok_age_18_20.json"
+      },
+      "meta_files": {
+        "full": "meta/weekend_hist.full.json",
+        "tiktok_age_18_20": "meta/weekend_hist.tiktok_age_18_20.json"
+      },
+      "fixture_files": {
+        "full": "fixtures/weekend_hist.full.json",
+        "tiktok_age_18_20": "fixtures/weekend_hist.tiktok_age_18_20.json"
+      }
+    },
+    {
+      "name": "daily_usage_to_gender_and_device",
+      "section": "Segments",
+      "spec_files": {
+        "full": "specs/daily_usage_to_gender_and_device.vl.json",
+        "tiktok_age_18_20": "specs/daily_usage_to_gender_and_device.vl.json"
+      },
+      "data_columns": [
+        "Gender",
+        "Device_Type",
+        "Mean_Daily_Usage_Hours",
+        "CI_Lower",
+        "CI_Upper",
+        "Group_N",
+        "Small_Flag"
+      ],
+      "primary_dataset": "chart_rows",
+      "required_datasets": [],
+      "dataset_sources": {
+        "chart_rows": "data.rows"
+      },
+      "shared_parameters": {
+        "name": "Device_Type",
+        "type": "point",
+        "fields": [
+          "Device_Type"
+        ],
+        "defined_in": "count_chart",
+        "used_by": [
+          "count_chart",
+          "mean_chart"
+        ],
+        "count_chart_legend": "hidden"
+      },
+      "meta_fields": [
+        "chart",
+        "columns",
+        "condition",
+        "confidence_level",
+        "n_total",
+        "n_valid",
+        "small_n_threshold",
+        "subtitle",
+        "title"
+      ],
+      "conditions": [
+        "full",
+        "tiktok_age_18_20"
+      ],
+      "data_files": {
+        "full": "data/daily_usage_to_gender_and_device.full.json",
+        "tiktok_age_18_20": "data/daily_usage_to_gender_and_device.tiktok_age_18_20.json"
+      },
+      "meta_files": {
+        "full": "meta/daily_usage_to_gender_and_device.full.json",
+        "tiktok_age_18_20": "meta/daily_usage_to_gender_and_device.tiktok_age_18_20.json"
+      },
+      "fixture_files": {
+        "full": "fixtures/daily_usage_to_gender_and_device.full.json",
+        "tiktok_age_18_20": "fixtures/daily_usage_to_gender_and_device.tiktok_age_18_20.json"
+      }
+    },
+    {
+      "name": "corr_chart",
+      "section": "Relationships",
+      "spec_files": {
+        "full": "specs/corr_chart.vl.json",
+        "tiktok_age_18_20": "specs/corr_chart.vl.json"
+      },
+      "data_columns": [
+        "row",
+        "column",
+        "r",
+        "pairwise_n",
+        "label"
+      ],
+      "primary_dataset": "chart_rows",
+      "required_datasets": [],
+      "dataset_sources": {
+        "chart_rows": "data.rows"
+      },
+      "shared_parameters": [
+        "hover"
+      ],
+      "meta_fields": [
+        "chart",
+        "columns",
+        "condition",
+        "n_total",
+        "pairwise_n_rule",
+        "subtitle",
+        "title"
+      ],
+      "conditions": [
+        "full",
+        "tiktok_age_18_20"
+      ],
+      "data_files": {
+        "full": "data/corr_chart.full.json",
+        "tiktok_age_18_20": "data/corr_chart.tiktok_age_18_20.json"
+      },
+      "meta_files": {
+        "full": "meta/corr_chart.full.json",
+        "tiktok_age_18_20": "meta/corr_chart.tiktok_age_18_20.json"
+      },
+      "fixture_files": {
+        "full": "fixtures/corr_chart.full.json",
+        "tiktok_age_18_20": "fixtures/corr_chart.tiktok_age_18_20.json"
+      }
+    }
+  ],
+  "non_chart_components": [
+    {
+      "name": "kpi",
+      "type": "html_summary",
+      "conditions": [
+        "full",
+        "tiktok_age_18_20"
+      ],
+      "data_key": "kpi",
+      "data_files": {
+        "full": "data/kpi.full.json",
+        "tiktok_age_18_20": "data/kpi.tiktok_age_18_20.json"
+      },
+      "meta_files": {
+        "full": "meta/kpi.full.json",
+        "tiktok_age_18_20": "meta/kpi.tiktok_age_18_20.json"
+      },
+      "fixture_files": {
+        "full": "fixtures/kpi.full.json",
+        "tiktok_age_18_20": "fixtures/kpi.tiktok_age_18_20.json"
+      },
+      "meta_fields": [
+        "cards",
+        "caveat",
+        "component",
+        "condition",
+        "subtitle",
+        "title"
+      ]
+    }
+  ]
+}

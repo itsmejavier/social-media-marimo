@@ -1,0 +1,35 @@
+{
+  "component": "kpi",
+  "condition": "tiktok_age_18_20",
+  "values": {
+    "records": 687,
+    "total_records": 4500,
+    "daily_usage": {
+      "mean": 5.368704512372633,
+      "n_valid": 687,
+      "n_total": 687,
+      "n_missing": 0,
+      "median": 4.8
+    },
+    "stress": {
+      "mean": 13.789165446559297,
+      "n_valid": 683,
+      "n_total": 687,
+      "n_missing": 4
+    },
+    "gpa": {
+      "mean": 3.4128955223880597,
+      "n_valid": 670,
+      "n_total": 687,
+      "n_missing": 17
+    },
+    "impact_counts": {
+      "Beneficial": 550,
+      "Neutral": 108,
+      "Negative": 29
+    },
+    "beneficial_pct": 80.05822416302766,
+    "neutral_pct": 15.720524017467248,
+    "negative_pct": 4.2212518195050945
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "component": "kpi",
+  "condition": "tiktok_age_18_20",
+  "title": "Key Indicators",
+  "subtitle": [
+    "687 filtered records from 4,500 clean records."
+  ],
+  "caveat": "Impact shares use the filtered record count; missing stress and GPA values are excluded from their means.",
+  "cards": [
+    {
+      "label": "Records",
+      "value_path": "records",
+      "format": "integer",
+      "caption": "of 4,500"
+    },
+    {
+      "label": "Average Daily Usage",
+      "value_path": "daily_usage.mean",
+      "format": "decimal2",
+      "suffix": " hours",
+      "caption": "median 4.80 hours"
+    },
+    {
+      "label": "Average of Perceived Stress Score",
+      "value_path": "stress.mean",
+      "format": "decimal2",
+      "caption": "n = 683 of 687"
+    },
+    {
+      "label": "Average GPA",
+      "value_path": "gpa.mean",
+      "format": "decimal2",
+      "caption": "n = 670 of 687"
+    },
+    {
+      "label": "Beneficial Share",
+      "value_path": "beneficial_pct",
+      "format": "decimal1",
+      "suffix": "%"
+    }
+  ]
+}

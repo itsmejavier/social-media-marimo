@@ -1,0 +1,263 @@
+{
+  "config": {
+    "view": {
+      "continuousWidth": 300,
+      "continuousHeight": 300
+    },
+    "axis": {
+      "gridOpacity": 0.25
+    },
+    "background": "transparent"
+  },
+  "vconcat": [
+    {
+      "layer": [
+        {
+          "mark": {
+            "type": "bar",
+            "size": 30
+          },
+          "encoding": {
+            "color": {
+              "field": "Device_Type",
+              "scale": {
+                "scheme": "reds"
+              },
+              "sort": [
+                "Smartphone",
+                "Tablet",
+                "Laptop/PC"
+              ],
+              "title": "Device Type",
+              "type": "nominal"
+            },
+            "fillOpacity": {
+              "condition": {
+                "test": "datum.Group_N < 30",
+                "value": 0.45
+              },
+              "value": 1
+            },
+            "opacity": {
+              "condition": {
+                "param": "param_acaea3fa3113c9e5",
+                "value": 1
+              },
+              "value": 0.25
+            },
+            "tooltip": [
+              {
+                "field": "Gender",
+                "title": "Gender",
+                "type": "nominal"
+              },
+              {
+                "field": "Device_Type",
+                "title": "Device Type",
+                "type": "nominal"
+              },
+              {
+                "field": "Mean_Daily_Usage_Hours",
+                "format": ",.2f",
+                "title": "Mean Daily Usage (hours)",
+                "type": "quantitative"
+              },
+              {
+                "field": "Group_N",
+                "format": ",d",
+                "title": "Group n",
+                "type": "quantitative"
+              },
+              {
+                "field": "Small_Flag",
+                "title": "Small-n Status",
+                "type": "nominal"
+              },
+              {
+                "field": "CI_Lower",
+                "format": ",.2f",
+                "title": "95% CI Lower",
+                "type": "quantitative"
+              },
+              {
+                "field": "CI_Upper",
+                "format": ",.2f",
+                "title": "95% CI Upper",
+                "type": "quantitative"
+              }
+            ],
+            "x": {
+              "axis": {
+                "labelAngle": 0
+              },
+              "field": "Gender",
+              "sort": [
+                "Female",
+                "Male",
+                "Non-Binary",
+                "Prefer not to say"
+              ],
+              "title": "Gender",
+              "type": "nominal"
+            },
+            "xOffset": {
+              "field": "Device_Type",
+              "sort": [
+                "Smartphone",
+                "Tablet",
+                "Laptop/PC"
+              ],
+              "type": "nominal"
+            },
+            "y": {
+              "field": "Mean_Daily_Usage_Hours",
+              "title": "Mean Daily Usage (hours)",
+              "type": "quantitative"
+            }
+          }
+        },
+        {
+          "mark": {
+            "type": "errorbar",
+            "color": "#665c5a",
+            "ticks": true
+          },
+          "encoding": {
+            "x": {
+              "axis": {
+                "labelAngle": 0
+              },
+              "field": "Gender",
+              "sort": [
+                "Female",
+                "Male",
+                "Non-Binary",
+                "Prefer not to say"
+              ],
+              "title": "Gender",
+              "type": "nominal"
+            },
+            "xOffset": {
+              "field": "Device_Type",
+              "sort": [
+                "Smartphone",
+                "Tablet",
+                "Laptop/PC"
+              ],
+              "type": "nominal"
+            },
+            "y": {
+              "field": "CI_Lower",
+              "title": "Mean Daily Usage (hours)",
+              "type": "quantitative"
+            },
+            "y2": {
+              "field": "CI_Upper"
+            }
+          },
+          "transform": [
+            {
+              "filter": "datum.Group_N >= 30"
+            }
+          ]
+        }
+      ],
+      "height": 250,
+      "width": 800
+    },
+    {
+      "mark": {
+        "type": "bar",
+        "cursor": "pointer",
+        "size": 20
+      },
+      "encoding": {
+        "color": {
+          "field": "Device_Type",
+          "legend": null,
+          "scale": {
+            "scheme": "reds"
+          },
+          "sort": [
+            "Smartphone",
+            "Tablet",
+            "Laptop/PC"
+          ],
+          "title": "Device Type",
+          "type": "nominal"
+        },
+        "opacity": {
+          "condition": {
+            "param": "param_acaea3fa3113c9e5",
+            "value": 1
+          },
+          "value": 0.25
+        },
+        "tooltip": [
+          {
+            "field": "Device_Type",
+            "title": "Device Type",
+            "type": "nominal"
+          },
+          {
+            "field": "Device_Count",
+            "format": ",d",
+            "title": "Number of Records",
+            "type": "quantitative"
+          }
+        ],
+        "x": {
+          "field": "Device_Count",
+          "title": "Number of Records",
+          "type": "quantitative"
+        },
+        "y": {
+          "field": "Device_Type",
+          "sort": [
+            "Smartphone",
+            "Tablet",
+            "Laptop/PC"
+          ],
+          "title": "Device Type",
+          "type": "nominal"
+        }
+      },
+      "height": 100,
+      "name": "view_2b9ecfaadfa45362_1",
+      "transform": [
+        {
+          "aggregate": [
+            {
+              "op": "sum",
+              "field": "Group_N",
+              "as": "Device_Count"
+            }
+          ],
+          "groupby": [
+            "Device_Type"
+          ]
+        }
+      ],
+      "width": 800
+    }
+  ],
+  "data": {
+    "name": "chart_rows"
+  },
+  "padding": 8,
+  "params": [
+    {
+      "name": "param_acaea3fa3113c9e5",
+      "select": {
+        "type": "point",
+        "fields": [
+          "Device_Type"
+        ]
+      },
+      "views": [
+        "view_2b9ecfaadfa45362_1"
+      ]
+    }
+  ],
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json"
+}

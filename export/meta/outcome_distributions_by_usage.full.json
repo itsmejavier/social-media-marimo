@@ -1,0 +1,230 @@
+{
+  "chart": "outcome_distributions_by_usage",
+  "condition": "full",
+  "n_total": 4500,
+  "columns": [
+    "Daily_Usage_Category",
+    "Sleep_Duration_Hours",
+    "Mental_Health_Index",
+    "Perceived_Stress_Score",
+    "Academic_Performance_GPA"
+  ],
+  "title": "Outcome Distributions by Daily Usage Category",
+  "subtitle": [
+    "Compared by daily usage category; observational data, not causal evidence.",
+    "Valid n (of 4,500): Sleep Duration 4,500; Mental Health Index 4,500; Perceived Stress Score 4,454; Academic Performance 4,415"
+  ],
+  "valid_n": {
+    "Sleep Duration (hours)": 4500,
+    "Mental Health Index": 4500,
+    "Perceived Stress Score": 4454,
+    "Academic Performance (GPA)": 4415
+  },
+  "groups": [
+    {
+      "Lookup_Key": "Sleep Duration (hours)|<3 hours",
+      "Group_Label": "<3 hours (n = 762)",
+      "Group_Order": 0
+    },
+    {
+      "Lookup_Key": "Mental Health Index|<3 hours",
+      "Group_Label": "<3 hours (n = 762)",
+      "Group_Order": 0
+    },
+    {
+      "Lookup_Key": "Perceived Stress Score|<3 hours",
+      "Group_Label": "<3 hours (n = 751)",
+      "Group_Order": 0
+    },
+    {
+      "Lookup_Key": "Academic Performance (GPA)|<3 hours",
+      "Group_Label": "<3 hours (n = 746)",
+      "Group_Order": 0
+    },
+    {
+      "Lookup_Key": "Sleep Duration (hours)|3-<5 hours",
+      "Group_Label": "3-<5 hours (n = 1,680)",
+      "Group_Order": 1
+    },
+    {
+      "Lookup_Key": "Mental Health Index|3-<5 hours",
+      "Group_Label": "3-<5 hours (n = 1,680)",
+      "Group_Order": 1
+    },
+    {
+      "Lookup_Key": "Perceived Stress Score|3-<5 hours",
+      "Group_Label": "3-<5 hours (n = 1,667)",
+      "Group_Order": 1
+    },
+    {
+      "Lookup_Key": "Academic Performance (GPA)|3-<5 hours",
+      "Group_Label": "3-<5 hours (n = 1,650)",
+      "Group_Order": 1
+    },
+    {
+      "Lookup_Key": "Sleep Duration (hours)|5-<7 hours",
+      "Group_Label": "5-<7 hours (n = 1,097)",
+      "Group_Order": 2
+    },
+    {
+      "Lookup_Key": "Mental Health Index|5-<7 hours",
+      "Group_Label": "5-<7 hours (n = 1,097)",
+      "Group_Order": 2
+    },
+    {
+      "Lookup_Key": "Perceived Stress Score|5-<7 hours",
+      "Group_Label": "5-<7 hours (n = 1,085)",
+      "Group_Order": 2
+    },
+    {
+      "Lookup_Key": "Academic Performance (GPA)|5-<7 hours",
+      "Group_Label": "5-<7 hours (n = 1,072)",
+      "Group_Order": 2
+    },
+    {
+      "Lookup_Key": "Sleep Duration (hours)|7-<10 hours",
+      "Group_Label": "7-<10 hours (n = 661)",
+      "Group_Order": 3
+    },
+    {
+      "Lookup_Key": "Mental Health Index|7-<10 hours",
+      "Group_Label": "7-<10 hours (n = 661)",
+      "Group_Order": 3
+    },
+    {
+      "Lookup_Key": "Perceived Stress Score|7-<10 hours",
+      "Group_Label": "7-<10 hours (n = 653)",
+      "Group_Order": 3
+    },
+    {
+      "Lookup_Key": "Academic Performance (GPA)|7-<10 hours",
+      "Group_Label": "7-<10 hours (n = 651)",
+      "Group_Order": 3
+    },
+    {
+      "Lookup_Key": "Sleep Duration (hours)|10+ hours",
+      "Group_Label": "10+ hours (n = 300)",
+      "Group_Order": 4
+    },
+    {
+      "Lookup_Key": "Mental Health Index|10+ hours",
+      "Group_Label": "10+ hours (n = 300)",
+      "Group_Order": 4
+    },
+    {
+      "Lookup_Key": "Perceived Stress Score|10+ hours",
+      "Group_Label": "10+ hours (n = 298)",
+      "Group_Order": 4
+    },
+    {
+      "Lookup_Key": "Academic Performance (GPA)|10+ hours",
+      "Group_Label": "10+ hours (n = 296)",
+      "Group_Order": 4
+    }
+  ],
+  "datasets": {
+    "group_counts": [
+      {
+        "Lookup_Key": "Sleep Duration (hours)|<3 hours",
+        "Group_Label": "<3 hours (n = 762)",
+        "Group_Order": 0
+      },
+      {
+        "Lookup_Key": "Mental Health Index|<3 hours",
+        "Group_Label": "<3 hours (n = 762)",
+        "Group_Order": 0
+      },
+      {
+        "Lookup_Key": "Perceived Stress Score|<3 hours",
+        "Group_Label": "<3 hours (n = 751)",
+        "Group_Order": 0
+      },
+      {
+        "Lookup_Key": "Academic Performance (GPA)|<3 hours",
+        "Group_Label": "<3 hours (n = 746)",
+        "Group_Order": 0
+      },
+      {
+        "Lookup_Key": "Sleep Duration (hours)|3-<5 hours",
+        "Group_Label": "3-<5 hours (n = 1,680)",
+        "Group_Order": 1
+      },
+      {
+        "Lookup_Key": "Mental Health Index|3-<5 hours",
+        "Group_Label": "3-<5 hours (n = 1,680)",
+        "Group_Order": 1
+      },
+      {
+        "Lookup_Key": "Perceived Stress Score|3-<5 hours",
+        "Group_Label": "3-<5 hours (n = 1,667)",
+        "Group_Order": 1
+      },
+      {
+        "Lookup_Key": "Academic Performance (GPA)|3-<5 hours",
+        "Group_Label": "3-<5 hours (n = 1,650)",
+        "Group_Order": 1
+      },
+      {
+        "Lookup_Key": "Sleep Duration (hours)|5-<7 hours",
+        "Group_Label": "5-<7 hours (n = 1,097)",
+        "Group_Order": 2
+      },
+      {
+        "Lookup_Key": "Mental Health Index|5-<7 hours",
+        "Group_Label": "5-<7 hours (n = 1,097)",
+        "Group_Order": 2
+      },
+      {
+        "Lookup_Key": "Perceived Stress Score|5-<7 hours",
+        "Group_Label": "5-<7 hours (n = 1,085)",
+        "Group_Order": 2
+      },
+      {
+        "Lookup_Key": "Academic Performance (GPA)|5-<7 hours",
+        "Group_Label": "5-<7 hours (n = 1,072)",
+        "Group_Order": 2
+      },
+      {
+        "Lookup_Key": "Sleep Duration (hours)|7-<10 hours",
+        "Group_Label": "7-<10 hours (n = 661)",
+        "Group_Order": 3
+      },
+      {
+        "Lookup_Key": "Mental Health Index|7-<10 hours",
+        "Group_Label": "7-<10 hours (n = 661)",
+        "Group_Order": 3
+      },
+      {
+        "Lookup_Key": "Perceived Stress Score|7-<10 hours",
+        "Group_Label": "7-<10 hours (n = 653)",
+        "Group_Order": 3
+      },
+      {
+        "Lookup_Key": "Academic Performance (GPA)|7-<10 hours",
+        "Group_Label": "7-<10 hours (n = 651)",
+        "Group_Order": 3
+      },
+      {
+        "Lookup_Key": "Sleep Duration (hours)|10+ hours",
+        "Group_Label": "10+ hours (n = 300)",
+        "Group_Order": 4
+      },
+      {
+        "Lookup_Key": "Mental Health Index|10+ hours",
+        "Group_Label": "10+ hours (n = 300)",
+        "Group_Order": 4
+      },
+      {
+        "Lookup_Key": "Perceived Stress Score|10+ hours",
+        "Group_Label": "10+ hours (n = 298)",
+        "Group_Order": 4
+      },
+      {
+        "Lookup_Key": "Academic Performance (GPA)|10+ hours",
+        "Group_Label": "10+ hours (n = 296)",
+        "Group_Order": 4
+      }
+    ]
+  },
+  "data_format": "wide"
+}

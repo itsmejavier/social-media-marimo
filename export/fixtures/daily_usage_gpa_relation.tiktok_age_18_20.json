@@ -1,0 +1,14 @@
+{
+  "chart": "daily_usage_gpa_relation",
+  "condition": "tiktok_age_18_20",
+  "n_total": 687,
+  "n_valid": 670,
+  "pairwise_pearson": -0.7147910994931729,
+  "panel_group": "Primary_Platform",
+  "panel_counts": [
+    {
+      "Primary_Platform": "TikTok",
+      "count": 687
+    }
+  ]
+}

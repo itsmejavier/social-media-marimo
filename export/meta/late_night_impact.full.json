@@ -1,0 +1,18 @@
+{
+  "chart": "late_night_impact",
+  "condition": "full",
+  "n_total": 4500,
+  "columns": [
+    "Late_Night_Usage",
+    "Overall_Impact"
+  ],
+  "title": "Overall Impact Compared by Late-Night Usage",
+  "subtitle": [
+    "Compared by late-night usage; observational data, not causal evidence.",
+    "n = 4,500"
+  ],
+  "valid_n": {
+    "Late Night Usage": 4500,
+    "Overall Impact": 4500
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "chart": "impact_by_usage",
+  "condition": "full",
+  "n_total": 4500,
+  "n_valid": 4500,
+  "share_by_category": [
+    {
+      "category": "<3 hours",
+      "impact": "Beneficial",
+      "count": 762,
+      "total": 762,
+      "share": 1.0
+    },
+    {
+      "category": "<3 hours",
+      "impact": "Neutral",
+      "count": 0,
+      "total": 762,
+      "share": 0.0
+    },
+    {
+      "category": "<3 hours",
+      "impact": "Negative",
+      "count": 0,
+      "total": 762,
+      "share": 0.0
+    },
+    {
+      "category": "3-<5 hours",
+      "impact": "Beneficial",
+      "count": 1665,
+      "total": 1680,
+      "share": 0.9910714285714286
+    },
+    {
+      "category": "3-<5 hours",
+      "impact": "Neutral",
+      "count": 15,
+      "total": 1680,
+      "share": 0.008928571428571428
+    },
+    {
+      "category": "3-<5 hours",
+      "impact": "Negative",
+      "count": 0,
+      "total": 1680,
+      "share": 0.0
+    },
+    {
+      "category": "5-<7 hours",
+      "impact": "Beneficial",
+      "count": 963,
+      "total": 1097,
+      "share": 0.877848678213309
+    },
+    {
+      "category": "5-<7 hours",
+      "impact": "Neutral",
+      "count": 134,
+      "total": 1097,
+      "share": 0.12215132178669097
+    },
+    {
+      "category": "5-<7 hours",
+      "impact": "Negative",
+      "count": 0,
+      "total": 1097,
+      "share": 0.0
+    },
+    {
+      "category": "7-<10 hours",
+      "impact": "Beneficial",
+      "count": 287,
+      "total": 661,
+      "share": 0.4341906202723147
+    },
+    {
+      "category": "7-<10 hours",
+      "impact": "Neutral",
+      "count": 359,
+      "total": 661,
+      "share": 0.5431164901664145
+    },
+    {
+      "category": "7-<10 hours",
+      "impact": "Negative",
+      "count": 15,
+      "total": 661,
+      "share": 0.0226928895612708
+    },
+    {
+      "category": "10+ hours",
+      "impact": "Beneficial",
+      "count": 4,
+      "total": 300,
+      "share": 0.013333333333333334
+    },
+    {
+      "category": "10+ hours",
+      "impact": "Neutral",
+      "count": 146,
+      "total": 300,
+      "share": 0.4866666666666667
+    },
+    {
+      "category": "10+ hours",
+      "impact": "Negative",
+      "count": 150,
+      "total": 300,
+      "share": 0.5
+    }
+  ]
+}

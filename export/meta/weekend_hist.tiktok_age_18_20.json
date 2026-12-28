@@ -1,0 +1,18 @@
+{
+  "chart": "weekend_hist",
+  "condition": "tiktok_age_18_20",
+  "n_total": 687,
+  "columns": [
+    "Weekend_Extra_Hours"
+  ],
+  "title": "Weekend Extra Hours Distribution",
+  "subtitle": [
+    "Histogram with 0.5-hour bin width.",
+    "n = 687"
+  ],
+  "n_valid": 687,
+  "bin": {
+    "method": "fixed",
+    "width_hours": 0.5
+  }
+}

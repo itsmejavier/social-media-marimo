@@ -1,0 +1,117 @@
+{
+  "chart": "daily_usage_to_gender_and_device",
+  "condition": "tiktok_age_18_20",
+  "n_total": 687,
+  "summary_rows": [
+    {
+      "Gender": "Female",
+      "Device_Type": "Smartphone",
+      "Mean_Daily_Usage_Hours": 5.420350877192982,
+      "CI_Lower": 5.123622990152591,
+      "CI_Upper": 5.717078764233373,
+      "Group_N": 285,
+      "Small_Flag": ""
+    },
+    {
+      "Gender": "Female",
+      "Device_Type": "Tablet",
+      "Mean_Daily_Usage_Hours": 6.1,
+      "CI_Lower": null,
+      "CI_Upper": null,
+      "Group_N": 9,
+      "Small_Flag": "SMALL n (<30)"
+    },
+    {
+      "Gender": "Female",
+      "Device_Type": "Laptop/PC",
+      "Mean_Daily_Usage_Hours": 5.236111111111111,
+      "CI_Lower": 4.417071521480233,
+      "CI_Upper": 6.055150700741988,
+      "Group_N": 36,
+      "Small_Flag": ""
+    },
+    {
+      "Gender": "Male",
+      "Device_Type": "Smartphone",
+      "Mean_Daily_Usage_Hours": 5.374253731343283,
+      "CI_Lower": 5.045328065980624,
+      "CI_Upper": 5.703179396705942,
+      "Group_N": 268,
+      "Small_Flag": ""
+    },
+    {
+      "Gender": "Male",
+      "Device_Type": "Tablet",
+      "Mean_Daily_Usage_Hours": 4.792307692307693,
+      "CI_Lower": null,
+      "CI_Upper": null,
+      "Group_N": 13,
+      "Small_Flag": "SMALL n (<30)"
+    },
+    {
+      "Gender": "Male",
+      "Device_Type": "Laptop/PC",
+      "Mean_Daily_Usage_Hours": 5.157777777777778,
+      "CI_Lower": 4.341776858564369,
+      "CI_Upper": 5.973778696991186,
+      "Group_N": 45,
+      "Small_Flag": ""
+    },
+    {
+      "Gender": "Non-Binary",
+      "Device_Type": "Smartphone",
+      "Mean_Daily_Usage_Hours": 5.699999999999999,
+      "CI_Lower": null,
+      "CI_Upper": null,
+      "Group_N": 13,
+      "Small_Flag": "SMALL n (<30)"
+    },
+    {
+      "Gender": "Non-Binary",
+      "Device_Type": "Tablet",
+      "Mean_Daily_Usage_Hours": null,
+      "CI_Lower": null,
+      "CI_Upper": null,
+      "Group_N": 0,
+      "Small_Flag": "SMALL n (<30)"
+    },
+    {
+      "Gender": "Non-Binary",
+      "Device_Type": "Laptop/PC",
+      "Mean_Daily_Usage_Hours": 4.76,
+      "CI_Lower": null,
+      "CI_Upper": null,
+      "Group_N": 5,
+      "Small_Flag": "SMALL n (<30)"
+    },
+    {
+      "Gender": "Prefer not to say",
+      "Device_Type": "Smartphone",
+      "Mean_Daily_Usage_Hours": 4.68,
+      "CI_Lower": null,
+      "CI_Upper": null,
+      "Group_N": 10,
+      "Small_Flag": "SMALL n (<30)"
+    },
+    {
+      "Gender": "Prefer not to say",
+      "Device_Type": "Tablet",
+      "Mean_Daily_Usage_Hours": 6.0,
+      "CI_Lower": null,
+      "CI_Upper": null,
+      "Group_N": 1,
+      "Small_Flag": "SMALL n (<30)"
+    },
+    {
+      "Gender": "Prefer not to say",
+      "Device_Type": "Laptop/PC",
+      "Mean_Daily_Usage_Hours": 7.35,
+      "CI_Lower": null,
+      "CI_Upper": null,
+      "Group_N": 2,
+      "Small_Flag": "SMALL n (<30)"
+    }
+  ],
+  "small_n_threshold": 30,
+  "ci_method": "normal 95%"
+}

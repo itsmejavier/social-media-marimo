@@ -1,0 +1,136 @@
+{
+  "config": {
+    "view": {
+      "continuousWidth": 300,
+      "continuousHeight": 300
+    },
+    "axis": {
+      "gridOpacity": 0.25
+    },
+    "background": "transparent"
+  },
+  "data": {
+    "name": "chart_rows"
+  },
+  "mark": {
+    "type": "boxplot",
+    "size": 24
+  },
+  "encoding": {
+    "color": {
+      "field": "Daily_Usage_Category",
+      "legend": null,
+      "scale": {
+        "scheme": "reds"
+      },
+      "sort": [
+        "<3 hours",
+        "3-<5 hours",
+        "5-<7 hours",
+        "7-<10 hours",
+        "10+ hours"
+      ],
+      "title": "Daily Usage Category",
+      "type": "nominal"
+    },
+    "detail": {
+      "field": "Group_Order",
+      "type": "quantitative"
+    },
+    "row": {
+      "field": "Outcome_Label",
+      "sort": [
+        "Sleep Duration (hours)",
+        "Mental Health Index",
+        "Perceived Stress Score",
+        "Academic Performance (GPA)"
+      ],
+      "title": null,
+      "type": "nominal"
+    },
+    "tooltip": [
+      {
+        "field": "Outcome_Label",
+        "title": "Outcome",
+        "type": "nominal"
+      },
+      {
+        "field": "Group_Label",
+        "title": "Daily Usage Category",
+        "type": "nominal"
+      },
+      {
+        "field": "Value",
+        "format": ",.2f",
+        "title": "Value",
+        "type": "quantitative"
+      }
+    ],
+    "x": {
+      "field": "Value",
+      "scale": {
+        "zero": false
+      },
+      "title": "Outcome Value",
+      "type": "quantitative"
+    },
+    "y": {
+      "field": "Group_Label",
+      "sort": {
+        "field": "Group_Order",
+        "op": "min",
+        "order": "ascending"
+      },
+      "title": "Daily Usage Category",
+      "type": "nominal"
+    }
+  },
+  "height": 150,
+  "padding": 8,
+  "resolve": {
+    "scale": {
+      "x": "independent",
+      "y": "independent"
+    }
+  },
+  "transform": [
+    {
+      "fold": [
+        "Sleep_Duration_Hours",
+        "Mental_Health_Index",
+        "Perceived_Stress_Score",
+        "Academic_Performance_GPA"
+      ],
+      "as": [
+        "Outcome",
+        "Value"
+      ]
+    },
+    {
+      "calculate": "datum.Outcome === 'Sleep_Duration_Hours' ? 'Sleep Duration (hours)' : datum.Outcome === 'Mental_Health_Index' ? 'Mental Health Index' : datum.Outcome === 'Perceived_Stress_Score' ? 'Perceived Stress Score' : 'Academic Performance (GPA)'",
+      "as": "Outcome_Label"
+    },
+    {
+      "calculate": "datum.Outcome_Label + '|' + datum.Daily_Usage_Category",
+      "as": "Lookup_Key"
+    },
+    {
+      "lookup": "Lookup_Key",
+      "from": {
+        "data": {
+          "name": "group_counts"
+        },
+        "key": "Lookup_Key",
+        "fields": [
+          "Group_Label",
+          "Group_Order"
+        ]
+      }
+    },
+    {
+      "filter": "isValid(datum.Value) && !isNaN(datum.Value)"
+    }
+  ],
+  "width": 800,
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json"
+}

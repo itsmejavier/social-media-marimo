@@ -1,0 +1,81 @@
+{
+  "chart": "stress_by_comparison",
+  "condition": "full",
+  "n_total": 4500,
+  "columns": [
+    "Social_Comparison_Frequency",
+    "Perceived_Stress_Score"
+  ],
+  "title": "Perceived Stress by Social Comparison Frequency",
+  "subtitle": [
+    "Compared by social comparison frequency; observational data, not causal evidence.",
+    "Valid n (of 4,500): Perceived Stress Score 4,454"
+  ],
+  "valid_n": 4454,
+  "groups": [
+    {
+      "Social_Comparison_Frequency": "Never",
+      "Comparison_Order": 0,
+      "Comparison_Label": "Never (n = 259)",
+      "Valid_N": 259
+    },
+    {
+      "Social_Comparison_Frequency": "Rarely",
+      "Comparison_Order": 1,
+      "Comparison_Label": "Rarely (n = 753)",
+      "Valid_N": 753
+    },
+    {
+      "Social_Comparison_Frequency": "Sometimes",
+      "Comparison_Order": 2,
+      "Comparison_Label": "Sometimes (n = 1,576)",
+      "Valid_N": 1576
+    },
+    {
+      "Social_Comparison_Frequency": "Frequently",
+      "Comparison_Order": 3,
+      "Comparison_Label": "Frequently (n = 1,240)",
+      "Valid_N": 1240
+    },
+    {
+      "Social_Comparison_Frequency": "Always",
+      "Comparison_Order": 4,
+      "Comparison_Label": "Always (n = 626)",
+      "Valid_N": 626
+    }
+  ],
+  "datasets": {
+    "group_counts": [
+      {
+        "Social_Comparison_Frequency": "Never",
+        "Comparison_Order": 0,
+        "Comparison_Label": "Never (n = 259)",
+        "Valid_N": 259
+      },
+      {
+        "Social_Comparison_Frequency": "Rarely",
+        "Comparison_Order": 1,
+        "Comparison_Label": "Rarely (n = 753)",
+        "Valid_N": 753
+      },
+      {
+        "Social_Comparison_Frequency": "Sometimes",
+        "Comparison_Order": 2,
+        "Comparison_Label": "Sometimes (n = 1,576)",
+        "Valid_N": 1576
+      },
+      {
+        "Social_Comparison_Frequency": "Frequently",
+        "Comparison_Order": 3,
+        "Comparison_Label": "Frequently (n = 1,240)",
+        "Valid_N": 1240
+      },
+      {
+        "Social_Comparison_Frequency": "Always",
+        "Comparison_Order": 4,
+        "Comparison_Label": "Always (n = 626)",
+        "Valid_N": 626
+      }
+    ]
+  }
+}

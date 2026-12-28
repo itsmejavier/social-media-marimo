@@ -1,0 +1,75 @@
+{
+  "chart": "stress_by_comparison",
+  "condition": "tiktok_age_18_20",
+  "n_total": 687,
+  "quartile_method": "linear",
+  "whisker_rule": "Tukey 1.5 IQR",
+  "outliers_included": true,
+  "boxplots": [
+    {
+      "n": 38,
+      "median": 13.0,
+      "q1": 9.0,
+      "q3": 16.75,
+      "whisker": {
+        "low": 0.0,
+        "high": 27.0
+      },
+      "outlier_count": 0,
+      "category": "Never",
+      "valid_n": 38
+    },
+    {
+      "n": 122,
+      "median": 14.0,
+      "q1": 10.0,
+      "q3": 18.75,
+      "whisker": {
+        "low": 0.0,
+        "high": 30.0
+      },
+      "outlier_count": 5,
+      "category": "Rarely",
+      "valid_n": 122
+    },
+    {
+      "n": 242,
+      "median": 13.0,
+      "q1": 8.0,
+      "q3": 18.0,
+      "whisker": {
+        "low": 0.0,
+        "high": 32.0
+      },
+      "outlier_count": 2,
+      "category": "Sometimes",
+      "valid_n": 242
+    },
+    {
+      "n": 191,
+      "median": 12.0,
+      "q1": 8.0,
+      "q3": 18.0,
+      "whisker": {
+        "low": 0.0,
+        "high": 33.0
+      },
+      "outlier_count": 1,
+      "category": "Frequently",
+      "valid_n": 191
+    },
+    {
+      "n": 90,
+      "median": 12.5,
+      "q1": 9.0,
+      "q3": 16.0,
+      "whisker": {
+        "low": 0.0,
+        "high": 26.0
+      },
+      "outlier_count": 6,
+      "category": "Always",
+      "valid_n": 90
+    }
+  ]
+}

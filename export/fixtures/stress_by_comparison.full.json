@@ -1,0 +1,75 @@
+{
+  "chart": "stress_by_comparison",
+  "condition": "full",
+  "n_total": 4500,
+  "quartile_method": "linear",
+  "whisker_rule": "Tukey 1.5 IQR",
+  "outliers_included": true,
+  "boxplots": [
+    {
+      "n": 259,
+      "median": 13.0,
+      "q1": 9.0,
+      "q3": 17.0,
+      "whisker": {
+        "low": 0.0,
+        "high": 29.0
+      },
+      "outlier_count": 6,
+      "category": "Never",
+      "valid_n": 259
+    },
+    {
+      "n": 753,
+      "median": 13.0,
+      "q1": 9.0,
+      "q3": 18.0,
+      "whisker": {
+        "low": 0.0,
+        "high": 31.0
+      },
+      "outlier_count": 15,
+      "category": "Rarely",
+      "valid_n": 753
+    },
+    {
+      "n": 1576,
+      "median": 13.0,
+      "q1": 8.0,
+      "q3": 18.0,
+      "whisker": {
+        "low": 0.0,
+        "high": 33.0
+      },
+      "outlier_count": 18,
+      "category": "Sometimes",
+      "valid_n": 1576
+    },
+    {
+      "n": 1240,
+      "median": 13.0,
+      "q1": 8.0,
+      "q3": 18.0,
+      "whisker": {
+        "low": 0.0,
+        "high": 33.0
+      },
+      "outlier_count": 10,
+      "category": "Frequently",
+      "valid_n": 1240
+    },
+    {
+      "n": 626,
+      "median": 13.0,
+      "q1": 9.0,
+      "q3": 18.0,
+      "whisker": {
+        "low": 0.0,
+        "high": 31.0
+      },
+      "outlier_count": 10,
+      "category": "Always",
+      "valid_n": 626
+    }
+  ]
+}

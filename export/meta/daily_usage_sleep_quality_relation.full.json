@@ -1,0 +1,42 @@
+{
+  "chart": "daily_usage_sleep_quality_relation",
+  "condition": "full",
+  "n_total": 4500,
+  "columns": [
+    "Sleep_Quality_Score",
+    "Daily_Usage_Hours",
+    "Sleep_Quality_Category"
+  ],
+  "title": "Daily Usage and Sleep Quality",
+  "subtitle": [
+    "Observational association; not evidence of causality.",
+    "n = 4,500"
+  ],
+  "n_valid": 4500,
+  "pairwise_pearson": -0.6812902859628985,
+  "shared_parameters": [
+    "nearest"
+  ],
+  "category_counts": [
+    {
+      "category": "Very Poor",
+      "count": 934
+    },
+    {
+      "category": "Poor",
+      "count": 1311
+    },
+    {
+      "category": "Neutral",
+      "count": 1543
+    },
+    {
+      "category": "Good",
+      "count": 621
+    },
+    {
+      "category": "Excellent",
+      "count": 91
+    }
+  ]
+}

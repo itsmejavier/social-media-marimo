@@ -1,0 +1,15 @@
+{
+  "chart": "platform_impact",
+  "condition": "tiktok_age_18_20",
+  "n_total": 687,
+  "columns": [
+    "Primary_Platform",
+    "Overall_Impact"
+  ],
+  "title": "Overall Impact by Primary Platform",
+  "subtitle": [
+    "Compared by primary platform; observational data, not causal evidence.",
+    "n = 687"
+  ],
+  "n_valid": 687
+}

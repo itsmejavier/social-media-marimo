@@ -1,0 +1,21 @@
+{
+  "chart": "daily_usage_sleep_duration_relation",
+  "condition": "tiktok_age_18_20",
+  "n_total": 687,
+  "columns": [
+    "Sleep_Duration_Hours",
+    "Daily_Usage_Hours",
+    "Age"
+  ],
+  "title": "Daily Usage and Sleep Duration",
+  "subtitle": [
+    "Observational association; not evidence of causality.",
+    "n = 687. LOESS trend line for all records."
+  ],
+  "n_valid": 687,
+  "pairwise_pearson": -0.7364662557548821,
+  "shared_parameters": [
+    "brush"
+  ],
+  "panel_group": "Age"
+}

@@ -1,0 +1,72 @@
+{
+  "config": {
+    "view": {
+      "continuousWidth": 300,
+      "continuousHeight": 300
+    },
+    "axis": {
+      "gridOpacity": 0.25
+    },
+    "background": "transparent"
+  },
+  "data": {
+    "name": "chart_rows"
+  },
+  "mark": {
+    "type": "bar",
+    "color": "#f65840"
+  },
+  "encoding": {
+    "opacity": {
+      "condition": {
+        "param": "param_dad5aee8a2b2a94c",
+        "value": 1
+      },
+      "value": 0.75
+    },
+    "tooltip": [
+      {
+        "bin": {
+          "maxbins": 20
+        },
+        "field": "Daily_Usage_Hours",
+        "title": "Daily Usage (hours)",
+        "type": "quantitative"
+      },
+      {
+        "aggregate": "count",
+        "field": "Daily_Usage_Hours",
+        "title": "Count of Records",
+        "type": "quantitative"
+      }
+    ],
+    "x": {
+      "bin": {
+        "maxbins": 20
+      },
+      "field": "Daily_Usage_Hours",
+      "title": "Daily Usage (hours)",
+      "type": "quantitative"
+    },
+    "y": {
+      "aggregate": "count",
+      "field": "Daily_Usage_Hours",
+      "title": "Count of Records",
+      "type": "quantitative"
+    }
+  },
+  "height": 250,
+  "padding": 8,
+  "params": [
+    {
+      "name": "param_dad5aee8a2b2a94c",
+      "select": {
+        "type": "point",
+        "clear": "pointerout",
+        "on": "pointerover"
+      }
+    }
+  ],
+  "width": 800,
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json"
+}

@@ -1,0 +1,113 @@
+{
+  "chart": "impact_by_usage",
+  "condition": "tiktok_age_18_20",
+  "n_total": 687,
+  "n_valid": 687,
+  "share_by_category": [
+    {
+      "category": "<3 hours",
+      "impact": "Beneficial",
+      "count": 112,
+      "total": 112,
+      "share": 1.0
+    },
+    {
+      "category": "<3 hours",
+      "impact": "Neutral",
+      "count": 0,
+      "total": 112,
+      "share": 0.0
+    },
+    {
+      "category": "<3 hours",
+      "impact": "Negative",
+      "count": 0,
+      "total": 112,
+      "share": 0.0
+    },
+    {
+      "category": "3-<5 hours",
+      "impact": "Beneficial",
+      "count": 248,
+      "total": 252,
+      "share": 0.9841269841269841
+    },
+    {
+      "category": "3-<5 hours",
+      "impact": "Neutral",
+      "count": 4,
+      "total": 252,
+      "share": 0.015873015873015872
+    },
+    {
+      "category": "3-<5 hours",
+      "impact": "Negative",
+      "count": 0,
+      "total": 252,
+      "share": 0.0
+    },
+    {
+      "category": "5-<7 hours",
+      "impact": "Beneficial",
+      "count": 151,
+      "total": 169,
+      "share": 0.893491124260355
+    },
+    {
+      "category": "5-<7 hours",
+      "impact": "Neutral",
+      "count": 18,
+      "total": 169,
+      "share": 0.10650887573964497
+    },
+    {
+      "category": "5-<7 hours",
+      "impact": "Negative",
+      "count": 0,
+      "total": 169,
+      "share": 0.0
+    },
+    {
+      "category": "7-<10 hours",
+      "impact": "Beneficial",
+      "count": 39,
+      "total": 102,
+      "share": 0.38235294117647056
+    },
+    {
+      "category": "7-<10 hours",
+      "impact": "Neutral",
+      "count": 61,
+      "total": 102,
+      "share": 0.5980392156862745
+    },
+    {
+      "category": "7-<10 hours",
+      "impact": "Negative",
+      "count": 2,
+      "total": 102,
+      "share": 0.0196078431372549
+    },
+    {
+      "category": "10+ hours",
+      "impact": "Beneficial",
+      "count": 0,
+      "total": 52,
+      "share": 0.0
+    },
+    {
+      "category": "10+ hours",
+      "impact": "Neutral",
+      "count": 25,
+      "total": 52,
+      "share": 0.4807692307692308
+    },
+    {
+      "category": "10+ hours",
+      "impact": "Negative",
+      "count": 27,
+      "total": 52,
+      "share": 0.5192307692307693
+    }
+  ]
+}

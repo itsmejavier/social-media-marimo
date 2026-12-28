@@ -1,0 +1,156 @@
+{
+  "chart": "academic_and_platform_comp",
+  "condition": "full",
+  "n_total": 4500,
+  "n_valid": 4500,
+  "cells": [
+    {
+      "platform": "Instagram",
+      "academic_level": "High School",
+      "count": 471,
+      "small_n": false,
+      "small_flag": ""
+    },
+    {
+      "platform": "Instagram",
+      "academic_level": "Undergraduate",
+      "count": 899,
+      "small_n": false,
+      "small_flag": ""
+    },
+    {
+      "platform": "Instagram",
+      "academic_level": "Postgraduate",
+      "count": 83,
+      "small_n": false,
+      "small_flag": ""
+    },
+    {
+      "platform": "TikTok",
+      "academic_level": "High School",
+      "count": 419,
+      "small_n": false,
+      "small_flag": ""
+    },
+    {
+      "platform": "TikTok",
+      "academic_level": "Undergraduate",
+      "count": 743,
+      "small_n": false,
+      "small_flag": ""
+    },
+    {
+      "platform": "TikTok",
+      "academic_level": "Postgraduate",
+      "count": 64,
+      "small_n": false,
+      "small_flag": ""
+    },
+    {
+      "platform": "YouTube",
+      "academic_level": "High School",
+      "count": 281,
+      "small_n": false,
+      "small_flag": ""
+    },
+    {
+      "platform": "YouTube",
+      "academic_level": "Undergraduate",
+      "count": 497,
+      "small_n": false,
+      "small_flag": ""
+    },
+    {
+      "platform": "YouTube",
+      "academic_level": "Postgraduate",
+      "count": 40,
+      "small_n": false,
+      "small_flag": ""
+    },
+    {
+      "platform": "Snapchat",
+      "academic_level": "High School",
+      "count": 146,
+      "small_n": false,
+      "small_flag": ""
+    },
+    {
+      "platform": "Snapchat",
+      "academic_level": "Undergraduate",
+      "count": 302,
+      "small_n": false,
+      "small_flag": ""
+    },
+    {
+      "platform": "Snapchat",
+      "academic_level": "Postgraduate",
+      "count": 24,
+      "small_n": true,
+      "small_flag": "SMALL n (<30)"
+    },
+    {
+      "platform": "Reddit",
+      "academic_level": "High School",
+      "count": 78,
+      "small_n": false,
+      "small_flag": ""
+    },
+    {
+      "platform": "Reddit",
+      "academic_level": "Undergraduate",
+      "count": 139,
+      "small_n": false,
+      "small_flag": ""
+    },
+    {
+      "platform": "Reddit",
+      "academic_level": "Postgraduate",
+      "count": 12,
+      "small_n": true,
+      "small_flag": "SMALL n (<30)"
+    },
+    {
+      "platform": "X (Twitter)",
+      "academic_level": "High School",
+      "count": 59,
+      "small_n": false,
+      "small_flag": ""
+    },
+    {
+      "platform": "X (Twitter)",
+      "academic_level": "Undergraduate",
+      "count": 133,
+      "small_n": false,
+      "small_flag": ""
+    },
+    {
+      "platform": "X (Twitter)",
+      "academic_level": "Postgraduate",
+      "count": 14,
+      "small_n": true,
+      "small_flag": "SMALL n (<30)"
+    },
+    {
+      "platform": "LinkedIn",
+      "academic_level": "High School",
+      "count": 23,
+      "small_n": true,
+      "small_flag": "SMALL n (<30)"
+    },
+    {
+      "platform": "LinkedIn",
+      "academic_level": "Undergraduate",
+      "count": 64,
+      "small_n": false,
+      "small_flag": ""
+    },
+    {
+      "platform": "LinkedIn",
+      "academic_level": "Postgraduate",
+      "count": 9,
+      "small_n": true,
+      "small_flag": "SMALL n (<30)"
+    }
+  ],
+  "small_n_threshold": 30
+}

@@ -1,0 +1,321 @@
+{
+  "chart": "outcome_distributions_by_usage",
+  "condition": "full",
+  "n_total": 4500,
+  "data_format": "wide",
+  "quartile_method": "linear",
+  "whisker_rule": "Tukey 1.5 IQR",
+  "outliers_included": true,
+  "valid_n": {
+    "Sleep Duration (hours)": 4500,
+    "Mental Health Index": 4500,
+    "Perceived Stress Score": 4454,
+    "Academic Performance (GPA)": 4415
+  },
+  "boxplots": [
+    {
+      "outcome": "Sleep_Duration_Hours",
+      "outcome_label": "Sleep Duration (hours)",
+      "groups": [
+        {
+          "n": 762,
+          "median": 7.7,
+          "q1": 7.1,
+          "q3": 8.275,
+          "whisker": {
+            "low": 5.4,
+            "high": 10.0
+          },
+          "outlier_count": 5,
+          "category": "<3 hours",
+          "outcome": "Sleep_Duration_Hours",
+          "outcome_label": "Sleep Duration (hours)"
+        },
+        {
+          "n": 1680,
+          "median": 7.1,
+          "q1": 6.6,
+          "q3": 7.8,
+          "whisker": {
+            "low": 4.8,
+            "high": 9.6
+          },
+          "outlier_count": 8,
+          "category": "3-<5 hours",
+          "outcome": "Sleep_Duration_Hours",
+          "outcome_label": "Sleep Duration (hours)"
+        },
+        {
+          "n": 1097,
+          "median": 6.5,
+          "q1": 5.9,
+          "q3": 7.1,
+          "whisker": {
+            "low": 4.3,
+            "high": 8.8
+          },
+          "outlier_count": 9,
+          "category": "5-<7 hours",
+          "outcome": "Sleep_Duration_Hours",
+          "outcome_label": "Sleep Duration (hours)"
+        },
+        {
+          "n": 661,
+          "median": 5.7,
+          "q1": 5.1,
+          "q3": 6.3,
+          "whisker": {
+            "low": 3.3,
+            "high": 8.1
+          },
+          "outlier_count": 0,
+          "category": "7-<10 hours",
+          "outcome": "Sleep_Duration_Hours",
+          "outcome_label": "Sleep Duration (hours)"
+        },
+        {
+          "n": 300,
+          "median": 4.5,
+          "q1": 4.0,
+          "q3": 5.2,
+          "whisker": {
+            "low": 3.0,
+            "high": 6.9
+          },
+          "outlier_count": 1,
+          "category": "10+ hours",
+          "outcome": "Sleep_Duration_Hours",
+          "outcome_label": "Sleep Duration (hours)"
+        }
+      ]
+    },
+    {
+      "outcome": "Mental_Health_Index",
+      "outcome_label": "Mental Health Index",
+      "groups": [
+        {
+          "n": 762,
+          "median": 93.0,
+          "q1": 88.0,
+          "q3": 98.0,
+          "whisker": {
+            "low": 73.0,
+            "high": 98.0
+          },
+          "outlier_count": 4,
+          "category": "<3 hours",
+          "outcome": "Mental_Health_Index",
+          "outcome_label": "Mental Health Index"
+        },
+        {
+          "n": 1680,
+          "median": 86.0,
+          "q1": 81.0,
+          "q3": 91.0,
+          "whisker": {
+            "low": 66.0,
+            "high": 98.0
+          },
+          "outlier_count": 3,
+          "category": "3-<5 hours",
+          "outcome": "Mental_Health_Index",
+          "outcome_label": "Mental Health Index"
+        },
+        {
+          "n": 1097,
+          "median": 78.0,
+          "q1": 72.0,
+          "q3": 82.0,
+          "whisker": {
+            "low": 57.0,
+            "high": 97.0
+          },
+          "outlier_count": 7,
+          "category": "5-<7 hours",
+          "outcome": "Mental_Health_Index",
+          "outcome_label": "Mental Health Index"
+        },
+        {
+          "n": 661,
+          "median": 68.0,
+          "q1": 62.0,
+          "q3": 73.0,
+          "whisker": {
+            "low": 46.0,
+            "high": 88.0
+          },
+          "outlier_count": 4,
+          "category": "7-<10 hours",
+          "outcome": "Mental_Health_Index",
+          "outcome_label": "Mental Health Index"
+        },
+        {
+          "n": 300,
+          "median": 53.0,
+          "q1": 45.75,
+          "q3": 57.25,
+          "whisker": {
+            "low": 32.0,
+            "high": 71.0
+          },
+          "outlier_count": 3,
+          "category": "10+ hours",
+          "outcome": "Mental_Health_Index",
+          "outcome_label": "Mental Health Index"
+        }
+      ]
+    },
+    {
+      "outcome": "Perceived_Stress_Score",
+      "outcome_label": "Perceived Stress Score",
+      "groups": [
+        {
+          "n": 751,
+          "median": 7.0,
+          "q1": 4.0,
+          "q3": 10.0,
+          "whisker": {
+            "low": 0.0,
+            "high": 19.0
+          },
+          "outlier_count": 4,
+          "category": "<3 hours",
+          "outcome": "Perceived_Stress_Score",
+          "outcome_label": "Perceived Stress Score"
+        },
+        {
+          "n": 1667,
+          "median": 11.0,
+          "q1": 8.0,
+          "q3": 14.0,
+          "whisker": {
+            "low": 0.0,
+            "high": 23.0
+          },
+          "outlier_count": 9,
+          "category": "3-<5 hours",
+          "outcome": "Perceived_Stress_Score",
+          "outcome_label": "Perceived Stress Score"
+        },
+        {
+          "n": 1085,
+          "median": 15.0,
+          "q1": 11.0,
+          "q3": 18.0,
+          "whisker": {
+            "low": 2.0,
+            "high": 28.0
+          },
+          "outlier_count": 3,
+          "category": "5-<7 hours",
+          "outcome": "Perceived_Stress_Score",
+          "outcome_label": "Perceived Stress Score"
+        },
+        {
+          "n": 653,
+          "median": 19.0,
+          "q1": 16.0,
+          "q3": 23.0,
+          "whisker": {
+            "low": 6.0,
+            "high": 32.0
+          },
+          "outlier_count": 6,
+          "category": "7-<10 hours",
+          "outcome": "Perceived_Stress_Score",
+          "outcome_label": "Perceived Stress Score"
+        },
+        {
+          "n": 298,
+          "median": 27.0,
+          "q1": 23.0,
+          "q3": 31.0,
+          "whisker": {
+            "low": 14.0,
+            "high": 40.0
+          },
+          "outlier_count": 0,
+          "category": "10+ hours",
+          "outcome": "Perceived_Stress_Score",
+          "outcome_label": "Perceived Stress Score"
+        }
+      ]
+    },
+    {
+      "outcome": "Academic_Performance_GPA",
+      "outcome_label": "Academic Performance (GPA)",
+      "groups": [
+        {
+          "n": 746,
+          "median": 3.76,
+          "q1": 3.55,
+          "q3": 3.9775,
+          "whisker": {
+            "low": 2.91,
+            "high": 4.0
+          },
+          "outlier_count": 0,
+          "category": "<3 hours",
+          "outcome": "Academic_Performance_GPA",
+          "outcome_label": "Academic Performance (GPA)"
+        },
+        {
+          "n": 1650,
+          "median": 3.59,
+          "q1": 3.4,
+          "q3": 3.8,
+          "whisker": {
+            "low": 2.82,
+            "high": 4.0
+          },
+          "outlier_count": 5,
+          "category": "3-<5 hours",
+          "outcome": "Academic_Performance_GPA",
+          "outcome_label": "Academic Performance (GPA)"
+        },
+        {
+          "n": 1072,
+          "median": 3.37,
+          "q1": 3.16,
+          "q3": 3.57,
+          "whisker": {
+            "low": 2.55,
+            "high": 4.0
+          },
+          "outlier_count": 3,
+          "category": "5-<7 hours",
+          "outcome": "Academic_Performance_GPA",
+          "outcome_label": "Academic Performance (GPA)"
+        },
+        {
+          "n": 651,
+          "median": 3.14,
+          "q1": 2.935,
+          "q3": 3.32,
+          "whisker": {
+            "low": 2.38,
+            "high": 3.84
+          },
+          "outlier_count": 9,
+          "category": "7-<10 hours",
+          "outcome": "Academic_Performance_GPA",
+          "outcome_label": "Academic Performance (GPA)"
+        },
+        {
+          "n": 296,
+          "median": 2.71,
+          "q1": 2.47,
+          "q3": 2.9325,
+          "whisker": {
+            "low": 1.9,
+            "high": 3.59
+          },
+          "outlier_count": 1,
+          "category": "10+ hours",
+          "outcome": "Academic_Performance_GPA",
+          "outcome_label": "Academic Performance (GPA)"
+        }
+      ]
+    }
+  ]
+}

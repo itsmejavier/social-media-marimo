@@ -1,0 +1,18 @@
+{
+  "chart": "corr_chart",
+  "condition": "full",
+  "n_total": 4500,
+  "columns": [
+    "row",
+    "column",
+    "r",
+    "pairwise_n",
+    "label"
+  ],
+  "title": "Correlation Matrix",
+  "subtitle": [
+    "Pearson correlation; pairwise valid n is shown in each tooltip; observational data, not causal evidence.",
+    "n = 4,500"
+  ],
+  "pairwise_n_rule": "Pairwise complete observations per row/column pair."
+}

@@ -1,0 +1,21 @@
+{
+  "chart": "daily_usage_sleep_duration_relation",
+  "condition": "full",
+  "n_total": 4500,
+  "columns": [
+    "Sleep_Duration_Hours",
+    "Daily_Usage_Hours",
+    "Age"
+  ],
+  "title": "Daily Usage and Sleep Duration",
+  "subtitle": [
+    "Observational association; not evidence of causality.",
+    "n = 4,500. LOESS trend line for all records."
+  ],
+  "n_valid": 4500,
+  "pairwise_pearson": -0.715902601911734,
+  "shared_parameters": [
+    "brush"
+  ],
+  "panel_group": "Age"
+}

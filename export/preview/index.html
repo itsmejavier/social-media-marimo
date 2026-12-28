@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,"><title>Social Media Impact - 8C-3 Export Preview</title>
+<script src="https://cdn.jsdelivr.net/npm/vega@6.2.0/build/vega.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/vega-lite@6.4.1/build/vega-lite.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/vega-embed@7.0.2/build/vega-embed.min.js"></script>
+<style>
+body{font-family:system-ui,sans-serif;margin:2rem;color:#222}.runtime{background:#f4f4f4;padding:.75rem;border-radius:.4rem}.chart,.kpi{margin:2rem 0 3rem}.subtitle,.caveat{white-space:pre-line;color:#555}.error{color:#9b1c1c;background:#fff0f0;border:1px solid #e0a0a0;padding:.75rem;white-space:pre-wrap}.kpi-cards{display:flex;flex-wrap:wrap;gap:1rem}.kpi-card{border:1px solid #ddd;border-radius:.5rem;padding:1rem;min-width:12rem}.kpi-value{font-size:1.6rem;font-weight:650;margin:.25rem 0}.kpi-caption{color:#666;font-size:.9rem}
+</style>
+</head><body>
+<h1>Social Media Impact - 8C-3 Export Preview</h1>
+<p class="runtime">Pinned runtime: Vega 6.2.0, Vega-Lite 6.4.1, vega-embed 7.0.2.</p>
+<label for="condition">Condition: </label><select id="condition"><option value="full">Full</option><option value="tiktok_age_18_20">TikTok + Age 18-20</option></select>
+<section class="chart"><h2 id="title-usage_hist">usage_hist</h2><div class="subtitle" id="subtitle-usage_hist"></div><div class="error" id="error-usage_hist" hidden></div><div id="view-usage_hist"></div></section>
+<section class="chart"><h2 id="title-daily_usage_gpa_relation">daily_usage_gpa_relation</h2><div class="subtitle" id="subtitle-daily_usage_gpa_relation"></div><div class="error" id="error-daily_usage_gpa_relation" hidden></div><div id="view-daily_usage_gpa_relation"></div></section>
+<section class="chart"><h2 id="title-daily_usage_sleep_duration_relation">daily_usage_sleep_duration_relation</h2><div class="subtitle" id="subtitle-daily_usage_sleep_duration_relation"></div><div class="error" id="error-daily_usage_sleep_duration_relation" hidden></div><div id="view-daily_usage_sleep_duration_relation"></div></section>
+<section class="chart"><h2 id="title-daily_usage_mental_health_relation">daily_usage_mental_health_relation</h2><div class="subtitle" id="subtitle-daily_usage_mental_health_relation"></div><div class="error" id="error-daily_usage_mental_health_relation" hidden></div><div id="view-daily_usage_mental_health_relation"></div></section>
+<section class="chart"><h2 id="title-impact_by_usage">impact_by_usage</h2><div class="subtitle" id="subtitle-impact_by_usage"></div><div class="error" id="error-impact_by_usage" hidden></div><div id="view-impact_by_usage"></div></section>
+<section class="chart"><h2 id="title-outcome_distributions_by_usage">outcome_distributions_by_usage</h2><div class="subtitle" id="subtitle-outcome_distributions_by_usage"></div><div class="error" id="error-outcome_distributions_by_usage" hidden></div><div id="view-outcome_distributions_by_usage"></div></section>
+<section class="chart"><h2 id="title-late_night_impact">late_night_impact</h2><div class="subtitle" id="subtitle-late_night_impact"></div><div class="error" id="error-late_night_impact" hidden></div><div id="view-late_night_impact"></div></section>
+<section class="chart"><h2 id="title-late_night_numeric_outcomes">late_night_numeric_outcomes</h2><div class="subtitle" id="subtitle-late_night_numeric_outcomes"></div><div class="error" id="error-late_night_numeric_outcomes" hidden></div><div id="view-late_night_numeric_outcomes"></div></section>
+<section class="chart"><h2 id="title-platform_impact">platform_impact</h2><div class="subtitle" id="subtitle-platform_impact"></div><div class="error" id="error-platform_impact" hidden></div><div id="view-platform_impact"></div></section>
+<section class="chart"><h2 id="title-academic_and_platform_comp">academic_and_platform_comp</h2><div class="subtitle" id="subtitle-academic_and_platform_comp"></div><div class="error" id="error-academic_and_platform_comp" hidden></div><div id="view-academic_and_platform_comp"></div></section>
+<section class="chart"><h2 id="title-stress_by_comparison">stress_by_comparison</h2><div class="subtitle" id="subtitle-stress_by_comparison"></div><div class="error" id="error-stress_by_comparison" hidden></div><div id="view-stress_by_comparison"></div></section>
+<section class="chart"><h2 id="title-daily_usage_sleep_quality_relation">daily_usage_sleep_quality_relation</h2><div class="subtitle" id="subtitle-daily_usage_sleep_quality_relation"></div><div class="error" id="error-daily_usage_sleep_quality_relation" hidden></div><div id="view-daily_usage_sleep_quality_relation"></div></section>
+<section class="chart"><h2 id="title-weekend_hist">weekend_hist</h2><div class="subtitle" id="subtitle-weekend_hist"></div><div class="error" id="error-weekend_hist" hidden></div><div id="view-weekend_hist"></div></section>
+<section class="chart"><h2 id="title-daily_usage_to_gender_and_device">daily_usage_to_gender_and_device</h2><div class="subtitle" id="subtitle-daily_usage_to_gender_and_device"></div><div class="error" id="error-daily_usage_to_gender_and_device" hidden></div><div id="view-daily_usage_to_gender_and_device"></div></section>
+<section class="chart"><h2 id="title-corr_chart">corr_chart</h2><div class="subtitle" id="subtitle-corr_chart"></div><div class="error" id="error-corr_chart" hidden></div><div id="view-corr_chart"></div></section>
+<section class="kpi"><h2 id="title-kpi">kpi</h2><div class="subtitle" id="subtitle-kpi"></div><div class="caveat" id="caveat-kpi"></div><div class="error" id="error-kpi" hidden></div><div class="kpi-cards" id="view-kpi"></div></section>
+<div class="error" id="error-preview" hidden></div>
+<script>
+const exportRoot=new URL('../',document.baseURI);
+async function fetchJson(url,label){
+ let response;
+ try{response=await fetch(url,{cache:'no-store'});}catch(e){throw new Error(`${label} URL="${url}" network error: ${e.message||e}`);}
+ if(!response.ok)throw new Error(`${label} URL="${url}" HTTP ${response.status}`);
+ return response.json();
+}
+function filePath(item,field,condition){
+ if(!Object.prototype.hasOwnProperty.call(item,field))throw new Error(`Missing manifest field "${field}" for "${item.name||item.component}"`);
+ const mapping=item[field];
+ if(!mapping||typeof mapping!=='object'||!mapping[condition])throw new Error(`Missing manifest field "${field}.${condition}" for "${item.name||item.component}"`);
+ return new URL(mapping[condition],exportRoot).href;
+}
+async function readManifest(){return fetchJson(new URL('manifest.json',exportRoot).href,'manifest');}
+async function getJson(item,field,condition){return fetchJson(filePath(item,field,condition),`${item.name||item.component} ${field} condition="${condition}"`);}
+function fail(id,label,error){const element=document.getElementById(id);element.hidden=false;element.textContent=`Export preview error for ${label}: ${error.message||error}`;}
+async function renderChart(chart,condition){
+ const spec=await getJson(chart,'spec_files',condition),data=await getJson(chart,'data_files',condition),meta=await getJson(chart,'meta_files',condition);
+ document.getElementById('title-'+chart.name).textContent=meta.title||chart.name;
+ document.getElementById('subtitle-'+chart.name).textContent=(meta.subtitle||[]).join('\n');
+ const runtime=structuredClone(spec);runtime.data={values:data.rows};runtime.datasets=runtime.datasets||{};
+ for(const dataset of chart.required_datasets||[]){const rows=meta.datasets&&meta.datasets[dataset];if(!rows)throw new Error(`chart="${chart.name}" condition="${condition}" missing dataset "${dataset}" in meta.datasets`);runtime.datasets[dataset]=rows;}
+ const view=document.getElementById('view-'+chart.name);view.replaceChildren();await vegaEmbed(view,runtime,{actions:false});
+}
+function valueAtPath(object,path){return path.split('.').reduce((value,key)=>value==null?null:value[key],object);}
+function formatKpi(value,format){
+ if(value==null||!Number.isFinite(Number(value)))return '-';
+ if(format==='integer')return new Intl.NumberFormat('en-US',{maximumFractionDigits:0}).format(value);
+ if(format==='decimal1')return Number(value).toFixed(1);
+ return Number(value).toFixed(2);
+}
+async function renderKpi(component,condition){
+ const data=await getJson(component,'data_files',condition),meta=await getJson(component,'meta_files',condition),summary=data.kpi;
+ document.getElementById('title-kpi').textContent=meta.title||'Key Indicators';
+ document.getElementById('subtitle-kpi').textContent=(meta.subtitle||[]).join('\n');
+ document.getElementById('caveat-kpi').textContent=meta.caveat||'';
+ const host=document.getElementById('view-kpi');host.replaceChildren();
+ for(const definition of meta.cards||[]){
+  const card=document.createElement('article');card.className='kpi-card';
+  const label=document.createElement('div');label.textContent=definition.label;
+  const value=document.createElement('div');value.className='kpi-value';value.textContent=formatKpi(valueAtPath(summary,definition.value_path),definition.format)+(definition.suffix||'');
+  card.append(label,value);
+  if(definition.caption){const caption=document.createElement('div');caption.className='kpi-caption';caption.textContent=definition.caption;card.append(caption);}
+  host.append(card);
+ }
+}
+async function renderAll(){
+ const condition=document.getElementById('condition').value;
+ document.getElementById('error-preview').hidden=true;
+ try{
+  const manifest=await readManifest();
+  for(const chart of manifest.charts||[]){
+   document.getElementById('error-'+chart.name).hidden=true;
+   try{await renderChart(chart,condition);}catch(error){fail('error-'+chart.name,chart.name,error);}
+  }
+  for(const component of manifest.non_chart_components||[]){
+   document.getElementById('error-'+component.name).hidden=true;
+   try{await renderKpi(component,condition);}catch(error){fail('error-'+component.name,component.name,error);}
+  }
+ }catch(error){fail('error-preview','manifest',error);}
+}
+document.getElementById('condition').addEventListener('change',renderAll);renderAll();
+</script></body></html>
