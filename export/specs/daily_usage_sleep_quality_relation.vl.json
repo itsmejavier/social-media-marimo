@@ -41,7 +41,7 @@
         "opacity": {
           "condition": [
             {
-              "param": "param_cdc06922ae450987",
+              "param": "param_c9173c9b286140fb",
               "value": 1,
               "empty": false
             }
@@ -74,7 +74,7 @@
         "opacity": {
           "condition": [
             {
-              "param": "param_cdc06922ae450987",
+              "param": "param_c9173c9b286140fb",
               "value": 0.3,
               "empty": false
             }
@@ -107,7 +107,7 @@
           "type": "quantitative"
         }
       },
-      "name": "view_18140b7be716dcc5_2",
+      "name": "view_3e77caffba4a871b_2",
       "transform": [
         {
           "aggregate": [
@@ -132,9 +132,12 @@
   "padding": 8,
   "params": [
     {
-      "name": "param_cdc06922ae450987",
+      "name": "param_c9173c9b286140fb",
       "select": {
         "type": "point",
+        "encodings": [
+          "x"
+        ],
         "fields": [
           "Sleep_Quality_Score"
         ],
@@ -142,7 +145,7 @@
         "on": "pointerover"
       },
       "views": [
-        "view_18140b7be716dcc5_2"
+        "view_3e77caffba4a871b_2"
       ]
     }
   ],

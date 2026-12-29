@@ -499,6 +499,7 @@ def _(
 
     corr_chart()
 
+
 @app.cell
 def _(mo):
     mo.md("""
@@ -1278,6 +1279,7 @@ def _(
 
     daily_usage_to_gender_and_device()
 
+
 @app.cell
 def _(
     BAR_HEIGHT,
@@ -1361,7 +1363,13 @@ def _(
 ):
     def build_daily_usage_sleep_quality_relation(df, *, data=None, title=None):
         source = df if data is None else data
-        nearest = alt.selection_point(nearest=True, on="pointerover", fields=["Sleep_Quality_Score"], empty=False)
+        nearest = alt.selection_point(
+            nearest=True, 
+            on="pointerover", 
+            fields=["Sleep_Quality_Score"], 
+            empty=False,
+            encodings=["x"],
+        )
         line = alt.Chart(source).mark_line(color="#f6573f").encode(
             x=alt.X("Sleep_Quality_Score:Q", title="Sleep Quality Score", axis=alt.Axis(format="d")),
             y=alt.Y("Daily_Usage_Hours:Q", title="Mean Daily Usage (hours)", aggregate="mean"),
